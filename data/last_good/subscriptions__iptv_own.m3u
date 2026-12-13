@@ -428,7 +428,7 @@ https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 #EXTINF:-1 group-title="地方",浙江经济生活
 http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8
 #EXTINF:-1 group-title="地方",浙江钱江都市
-https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
+http://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
 #EXTINF:-1 group-title="地方",海东综合频道
 https://hls-hdapp.hdhhy.cn/ashh-tv/zhds.m3u8?sign=26c873e6e3d94ba02aa78c0fbf326dfd&t=1886228277
 #EXTINF:-1 group-title="地方",海宁新闻综合
@@ -1393,8 +1393,6 @@ mitv://generationnexxxt.com:19806/cdbfcfca93f846c7bcc30d0fd108923f
 mitv://generationnexxxt.com:19806/e60c9c99922d4fed8cfb3a8333f2d360
 #EXTINF:-1 group-title="其他",TechStorm
 mitv://generationnexxxt.com:19806/994876c6aadc4234ba73441f18d36602
-#EXTINF:-1 group-title="其他",Terra Mater WILD
-https://amg01775-amg01775c1-amgplt0343.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0343/playlist.m3u8
 #EXTINF:-1 group-title="其他",Thai PBS
 https://thaipbs-mcx0wm.cdn.byteark.com/vtt-live/playlist.m3u8
 #EXTINF:-1 group-title="其他",The First

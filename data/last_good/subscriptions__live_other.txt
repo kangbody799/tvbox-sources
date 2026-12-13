@@ -104,7 +104,6 @@ SportsGrid,https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
 Star Movies HD,mitv://generationnexxxt.com:19806/cdbfcfca93f846c7bcc30d0fd108923f
 STAR World,mitv://generationnexxxt.com:19806/e60c9c99922d4fed8cfb3a8333f2d360
 TechStorm,mitv://generationnexxxt.com:19806/994876c6aadc4234ba73441f18d36602
-Terra Mater WILD,https://amg01775-amg01775c1-amgplt0343.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0343/playlist.m3u8
 Thai PBS,https://thaipbs-mcx0wm.cdn.byteark.com/vtt-live/playlist.m3u8
 The First,https://thefirst-oando.amagi.tv/playlist.m3u8
 Thrill,mitv://generationnexxxt.com:19806/1c3c73215afd42558101c3ee65737202
