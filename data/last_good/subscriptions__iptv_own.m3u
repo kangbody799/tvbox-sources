@@ -12,7 +12,7 @@ https://ldcctvwbcdks.v.kcdnvip.com/ldcctvwbcd/cdrmldcctv5_1/index.m3u8?b=200-400
 #EXTINF:-1 group-title="央视",CCTV6
 https://ldocctvwbcdbd.a.bdydns.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u8?b=200-4000
 #EXTINF:-1 group-title="央视",CCTV7
-https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv7_1/index.m3u8?b=200-4000
+mitv://generationnexxxt.com:19806/e70ef03e57794075962ec3960df5b167
 #EXTINF:-1 group-title="央视",CCTV8
 https://ldocctvwbcdks.v.kcdnvip.com/ldocctvwbcd/cdrmldcctv8_1/index.m3u8?b=200-4000
 #EXTINF:-1 group-title="央视",CCTV9
@@ -22,13 +22,13 @@ https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv10_1/index.m3u8?b=200
 #EXTINF:-1 group-title="央视",CCTV11
 https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv11_1/index.m3u8?b=200-4000
 #EXTINF:-1 group-title="央视",CCTV12
-https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv12_1/index.m3u8?b=200-4000
+mitv://generationnexxxt.com:19806/70a7e5f93ab14d978706c237fe142277
 #EXTINF:-1 group-title="央视",CCTV13新闻频道
 https://ldncctvwbcdbd.a.bdydns.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8?b=200-4000
 #EXTINF:-1 group-title="央视",CCTV14
 https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctvchild_1/index.m3u8?b=200-4000
 #EXTINF:-1 group-title="央视",CCTV15
-https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv15_1/index.m3u8?b=200-4000
+mitv://generationnexxxt.com:19806/8914df6967f546eb8cf20ea35946ad8d
 #EXTINF:-1 group-title="央视",CCTV17
 https://ldocctvwbcdbyte.volcfcdn.com/ldocctvwbcd/cdrmldcctv17_1/index.m3u8?b=200-4000
 #EXTINF:-1 group-title="央视",CCTV1 8M
@@ -422,7 +422,7 @@ https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
 #EXTINF:-1 group-title="地方",浙江少儿
 http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8
 #EXTINF:-1 group-title="地方",浙江民生休闲
-https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
+http://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8
 #EXTINF:-1 group-title="地方",浙江科教影视
 https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8
 #EXTINF:-1 group-title="地方",浙江经济生活
