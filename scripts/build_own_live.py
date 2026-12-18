@@ -45,12 +45,15 @@ SOURCE_FILES = [
     ('akira网络', 'akira_web.m3u'),
     # NativeWasmTv 内置频道表提取的央视固定 CDN 地址(无签名/无过期, 长期稳定)
     ('ntv央视', 'ntv.m3u'),
+    # vbskycn/iptv 上游备用(IPv4 静态聚合, 每日更新无签发; 仅纳入可探测的 .m3u8 线路)
+    ('vbsky备用', 'vbsky_iptv4.txt'),
 ]
 # 注意：短效/每日变动源（央视频 ysp、聚盒聚合、webview 插件）已移到 raw/live_unstable/，
 # 由 build_unstable_live.py 单独生成订阅，不进入本稳定源主列表。
 # 来源可信度(越小越优先); ntv央视是官方固定 CDN 源, 可播时优先靠前
 SRC_RANK = {'范明明': 1, 'Kimentanm': 2, '老刘备': 3, 'YanG': 4,
-            'akira精选': 5, 'akira海外': 6, 'akira网络': 7, 'ntv央视': 2}
+            'akira精选': 5, 'akira海外': 6, 'akira网络': 7, 'ntv央视': 2,
+            'vbsky备用': 9}  # 备用源: 同链路质量下排在其他来源之后
 
 
 def load_source_files():

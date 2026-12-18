@@ -6,8 +6,8 @@ NewTV军旅剧场,http://39.134.66.66/PLTV/88888888/224/3221225560/index.m3u8
 NewTV农业致富,http://39.134.66.66/PLTV/88888888/224/3221225552/index.m3u8
 NewTV动作电影,http://39.134.66.66/PLTV/88888888/224/3221225555/index.m3u8
 NewTV古装剧场,http://39.134.66.66/PLTV/88888888/224/3221225524/index.m3u8
-NewTV家庭剧场,http://39.134.66.66/PLTV/88888888/224/3221225538/index.m3u8
-NewTV家庭剧场「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225682/index.m3u8
+NewTV家庭剧场,http://39.134.66.66/PLTV/88888888/224/3221225682/index.m3u8
+NewTV家庭剧场「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225538/index.m3u8
 NewTV怡伴健康,http://39.134.66.66/PLTV/88888888/224/3221225571/index.m3u8
 NewTV惊悚悬疑,http://39.134.66.66/PLTV/88888888/224/3221225553/index.m3u8
 NewTV明星大片,http://39.134.66.66/PLTV/88888888/224/3221225550/index.m3u8
@@ -141,11 +141,17 @@ NewTV金牌综艺,http://39.134.66.66/PLTV/88888888/224/3221225525/index.m3u8
 咪咕视频16,http://39.134.66.66/PLTV/88888888/224/3221225658/index.m3u8
 咪咕视频 30M2160HDR,http://39.134.66.66/PLTV/88888888/224/3221225655/index.m3u8
 咪咕音乐,http://[2409:8087:1a01:df::4077]/PLTV/88888888/224/3221225904/index.m3u8
-哈尔滨娱乐,http://39.134.66.66/PLTV/88888888/224/3221225699/index.m3u8
-哈尔滨影视,http://39.134.66.66/PLTV/88888888/224/3221225700/index.m3u8
-哈尔滨新闻综合,http://39.134.66.66/PLTV/88888888/224/3221225684/index.m3u8
-哈尔滨生活,http://39.134.66.66/PLTV/88888888/224/3221225698/index.m3u8
-哈尔滨资讯,http://39.134.66.66/PLTV/88888888/224/3221225697/index.m3u8
+哈尔滨娱乐,http://stream.hrbtv.net/ylpd/sd/live.m3u8?zheild
+哈尔滨娱乐「vbsky备用」,https://stream.hrbtv.net/ylpd/sd/live.m3u8
+哈尔滨娱乐「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225699/index.m3u8
+哈尔滨影视,http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
+哈尔滨影视「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225700/index.m3u8
+哈尔滨新闻综合,http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
+哈尔滨新闻综合「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225684/index.m3u8
+哈尔滨生活,http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
+哈尔滨生活「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225698/index.m3u8
+哈尔滨资讯,http://stream.hrbtv.net/zxpd/sd/live.m3u8
+哈尔滨资讯「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225697/index.m3u8
 大庆公共,http://39.134.66.66/PLTV/88888888/224/3221225734/index.m3u8
 大庆新闻综合,http://39.134.66.66/PLTV/88888888/224/3221225736/index.m3u8
 求索动物8M,http://39.134.66.66/PLTV/88888888/224/3221225730/index.m3u8

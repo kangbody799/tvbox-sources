@@ -52,7 +52,7 @@
 
 | 类别 | 来源 | 更新方式 | 订阅地址 |
 |---|---|---|---|
-| **✅ 稳定源（推荐）** | 老刘备 / Kimentanm / 范明明 / YanG / akira 三源 / NativeWasmTv 央视固定 CDN | 每日自动刷新、每日探测 | `https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/iptv_own.json` |
+| **✅ 稳定源（推荐）** | 老刘备 / Kimentanm / 范明明 / YanG / akira 三源 / NativeWasmTv 央视固定 CDN / **vbskycn/iptv4（上游备用）** | 每日自动刷新、每日探测 | `https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/iptv_own.json` |
 | **⚠️ 短效备用源** | 央视频匿名签发（短效签名）/ 聚盒聚合站 | **不进每日流水线**，按需手动刷新 | `https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_unstable.json` |
 
 其他格式：
@@ -64,7 +64,7 @@
 | 短效源 m3u | `https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_unstable.m3u` |
 
 > 稳定源每条频道保留多条线路并按可用性排序：实测可播优先 → 电视专用协议(mitv/rtmp) → 运营商直连 → 普通 m3u8 → 带鉴权参数的排最后。`mitv://` 为小米电视专用协议，自动探测工具测不出但在电视上可播，已保留。
-> 短效源**已去重**且完全独立存放，不参与每日扫描（探测线路从 634 降至 540），避免电视端误选几小时就过期的线路。央视频频道需要重新签发时才更新，刷新后记得清 CDN 缓存。详细统计见 [`reports/live_own_report.md`](reports/live_own_report.md)。
+> 短效源**已去重**且完全独立存放，不参与每日扫描，避免电视端误选几小时就过期的线路。央视频频道需要重新签发时才更新，刷新后记得清 CDN 缓存。vbskycn/iptv 的 `iptv4.txt` 作为上游备用纳入每日探测，但来源优先级最低——同频道有其他可播线路时不会抢占前排。详细统计见 [`reports/live_own_report.md`](reports/live_own_report.md)。
 
 ---
 

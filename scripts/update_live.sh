@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # 直播源每日流水线（只处理"稳定、长期可用"来源）
 # 用法: bash scripts/update_live.sh
-#   1) 下载稳定来源聚合文件到 raw/live/（老刘备/Kimentanm/范明明/YanG/akira）
+#   1) 下载稳定来源聚合文件到 raw/live/（老刘备/Kimentanm/范明明/YanG/akira/vbskycn备用）
 #   2) NativeWasmTv 内置频道表提取央视固定 CDN 地址 (ntv_fetch.py)
 #   3) 聚合地址测活 (live_manager.py test)
 #   4) 频道级全量探测 (live_probe_all.py，频道名规范化 + 安全阀)
@@ -23,6 +23,8 @@ declare -A LIVE_URLS=(
   [akira_iptv.m3u]="https://cdn.jsdelivr.net/gh/akiralereal/iptv@main/IPTV.m3u"
   [akira_overseas.m3u]="https://cdn.jsdelivr.net/gh/akiralereal/iptv@main/IPTV-overseas.m3u"
   [akira_web.m3u]="https://cdn.jsdelivr.net/gh/akiralereal/iptv@main/from-the-web/from-the-web.m3u"
+  # vbskycn/iptv 上游备用(IPv4 聚合, 每日更新; IPv6 源仅占位不含频道)
+  [vbsky_iptv4.txt]="https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.txt"
 )
 for f in "${!LIVE_URLS[@]}"; do
   # 单源下载失败时保留原缓存文件，避免写空
