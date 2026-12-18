@@ -1,13 +1,5 @@
 {
   "note": "这些源启用前会先显示广告落地页, 已降至订阅末尾且不进入快速精选, 仅作备用",
-  "count": 1,
-  "urls": [
-    {
-      "name": "109. 影视仓官方(one)",
-      "url": "https://700sjro44343.vicp.fun/240731/one/",
-      "group": "用户提供",
-      "ad_marker": "adsbygoogle",
-      "latency": 2.25
-    }
-  ]
+  "count": 0,
+  "urls": []
 }

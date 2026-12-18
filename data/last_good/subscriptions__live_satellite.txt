@@ -126,8 +126,8 @@
 广西卫视「范明明」,http://jxcbn.ws-cdn.gitv.tv/hls/GUANGXHD/index.m3u8?gMac=unknown&livodToken=a71e93bbbb5e737e3ca6045ab8958d7b1f6b03b2cfcc398439f6b9111e29a053_1720509270_604800&fromCDN=ws
 广西卫视 8M,http://111.2.185.168/fjnetv51.live.bestvcdn.com.cn/D_bestvfreekey-showto_D/live/program/live/gxwshd8m/8000000/mnf.m3u8
 康巴卫视,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001313/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
-延边卫视,https://srs.iyb983.cn:443/video/CYS/index.m3u8
-延边卫视「vbsky备用」,https://srs.iyb983.cn/video/CYS/index.m3u8
+延边卫视,https://srs.iyb983.cn/video/CYS/index.m3u8
+延边卫视「vbsky备用」,https://srs.iyb983.cn:443/video/CYS/index.m3u8
 延边卫视「vbsky备用」,http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
 延边卫视「老刘备」,http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001307/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 延边卫视「范明明」,http://live.ybtvyun.com/video/s10006-44f040627ca1/index.m3u8
@@ -167,15 +167,15 @@
 河南卫视「范明明」,http://58.248.112.205:8006/GD_CUCC/G_HENAN-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHWZ%2Fm7n7CVTCrcobp4nZ6sZSM%2B19aM2hw2IMIRHBBV72&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
 河南卫视「范明明」,http://jxcbn.ws-cdn.gitv.tv/hls/HENHD/index.m3u8?gMac=unknown&livodToken=c7713f989c35d7b798afec34071e72743fa784617458f4679369d1842cd422ac_1720508889_604800&fromCDN=ws
 河南卫视 8M,http://111.2.185.168/fjnetv51.live.bestvcdn.com.cn/D_bestvfreekey-showto_D/live/program/live/hnwshd8m/8000000/mnf.m3u8
-浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-浙江卫视「vbsky备用」,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
+浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
+浙江卫视「vbsky备用」,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 浙江卫视「vbsky备用」,http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+浙江卫视「akira精选」,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+浙江卫视「vbsky备用」,http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
 浙江卫视「老刘备」,http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 浙江卫视「范明明」,http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
 浙江卫视「范明明」,http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-浙江卫视「vbsky备用」,http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
 浙江卫视「vbsky备用」,http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
-浙江卫视「akira精选」,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 浙江卫视「老刘备」,mitv://generationnexxxt.com:19806/7bf4b3a65eaf421ab6d71bd8dcc4547a
 浙江卫视「Kimentanm」,http://101.35.240.114:88/live.php?id=浙江卫视
 浙江卫视「Kimentanm」,http://101.35.240.114:88/live.php?id=浙江卫视4K
@@ -270,9 +270,9 @@
 青海卫视「范明明」,http://jxcbn.ws-cdn.gitv.tv/hls/QHWS/index.m3u8?gMac=unknown&livodToken=495e44fa15aa6f066ed03ad059c8141856fd0591fd05036b71f202d50d2ee91f_1720508709_604800&fromCDN=ws
 青海卫视「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225573/index.m3u8
 青海安多卫视,http://39.134.66.66/PLTV/88888888/224/3221225531/index.m3u8
-黑龙江卫视,https://idclive.hljtv.com:4430/live/hljws_own.m3u8
-黑龙江卫视「老刘备」,mitv://generationnexxxt.com:19806/2f690600a9454710b15b0e90853268c3
+黑龙江卫视,mitv://generationnexxxt.com:19806/2f690600a9454710b15b0e90853268c3
 黑龙江卫视「Kimentanm」,http://101.35.240.114:88/live.php?id=黑龙江卫视
+黑龙江卫视「vbsky备用」,https://idclive.hljtv.com:4430/live/hljws_own.m3u8
 黑龙江卫视「老刘备」,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001338/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 黑龙江卫视「老刘备」,http://[2409:8087:1a01:df::4077]/PLTV/88888888/224/3221225985/index.m3u8
 黑龙江卫视「范明明」,http://58.248.112.205:8006/GD_CUCC/G_HEILONGJIANG-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHYGO4sBlEXR27vS0rpENy%2BBCfQjfKrVAhZ7nyqv5N0cI&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b
