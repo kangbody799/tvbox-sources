@@ -4,7 +4,7 @@
 #   1) 下载稳定来源聚合文件到 raw/live/（老刘备/Kimentanm/范明明/YanG/akira/vbskycn备用）
 #   2) NativeWasmTv 内置频道表提取央视固定 CDN 地址 (ntv_fetch.py)
 #   3) 聚合地址测活 (live_manager.py test)
-#   4) 频道级全量探测 (live_probe_all.py，频道名规范化 + 安全阀)
+#   4) 频道级探测 (live_probe_all.py，频道名规范化 + 安全阀 + 质量轮转)
 #   5) 构建稳定源自建订阅 (build_own_live.py，type防护 + 失败回退)
 #   6) 生成 nTv 插件加载清单 (ntv_plugin_fetch.py，仅指向本仓库配置)
 #
@@ -44,7 +44,14 @@ python scripts/ntv_fetch.py
 echo "=== [3/6] 聚合地址测活 ==="
 python scripts/live_manager.py test
 
-echo "=== [4/6] 频道级全量探测(仅稳定源) ==="
+echo "=== [4/6] 频道级探测(仅稳定源; 日常跳过冷藏线路, 周日全量复扫) ==="
+# 质量轮转: UTC 周日设为周扫日, 复扫冷藏线路看是否复活(北京时间周一凌晨/白天, 避开高峰)
+if [ "$(date -u +%u)" = "7" ]; then
+  export LIVE_WEEKLY_RECHECK=1
+  echo "  📅 UTC 周日: 周扫模式, 复扫全部线路(含冷藏)"
+else
+  unset LIVE_WEEKLY_RECHECK
+fi
 python scripts/live_probe_all.py
 
 echo "=== [5/6] 构建稳定源自建订阅 ==="

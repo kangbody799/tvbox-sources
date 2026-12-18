@@ -33,6 +33,7 @@ REPORTS = os.path.join(BASE, 'reports')
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import (normalize_channel_name, scrub_url_type, scrub_name_type,
                     save_last_good, restore_last_good, has_content)
+import live_quality as quality
 
 SOURCE_FILES = [
     ('老刘备', 'liucn_tvlive.txt'),
@@ -126,6 +127,9 @@ def build():
         for x in json.load(open(pp, encoding='utf-8')):
             probe[x['url']] = {'ok': x['ok'], 'latency': x['latency'], 'code': x['code']}
 
+    # 质量台账(优质/常规/冷藏), 用于轮转排序: 优质靠前, 冷藏(质量不佳)靠后
+    q = quality.load()
+
     # 汇总所有频道 -> {norm_name: {name, group, lines:[...]}}
     channels = {}
     for src, fn in load_source_files():
@@ -144,29 +148,35 @@ def build():
                 'ok': t.get('ok', False),
                 'latency': t.get('latency', 99),
                 'code': t.get('code', 0),
+                'tier': quality.tier_for(url, q),
             }
             if key not in channels:
                 channels[key] = {'name': name, 'group': grp, 'lines': []}
             channels[key]['lines'].append(line)
 
     # 线路质量评分(越小越优先)
+    # 维度顺序: 质量档位 → 实测可播 → 协议可信度 → 延迟 → 来源可信度
     def line_score(L):
         url = L['url']
-        # 1) 实测可播 -> 最优先
+        tier = quality.tier_for(url, q)
+        # 1) 冷藏(连续失败多次,质量不佳) -> 一律排末尾, 即便本次偶发可播也要再观察
+        if tier == 2:
+            return (9, 0, 0, 0, SRC_RANK.get(L['src'], 9))
+        # 2) 实测可播 -> 最优先; 其中长期优质(tier=0)再压过一般可播(tier=1)
         if L['ok']:
-            return (0, L['latency'], 0)
-        # 2) 含可疑鉴权参数(mac/Authinfo/token/livodToken) -> 别人设备绑定,电视用不了,降到最后
+            return (0, tier, 0, L['latency'], 0)
+        # 3) 含可疑鉴权参数(mac/Authinfo/token/livodToken) -> 设备绑定,电视用不了
         suspicious = re.search(r'(mac=|Authinfo=|livodToken=|gMac=|token=)', url, re.I)
         if suspicious:
-            return (3, 0, SRC_RANK.get(L['src'], 9))
-        # 3) 协议类型: mitv/rtmp 电视专用内核可播(高于未验证的公网m3u8)
+            return (3, tier, 0, 0, SRC_RANK.get(L['src'], 9))
+        # 4) 协议类型: mitv/rtmp 电视专用内核可播(高于未验证的公网m3u8)
         if url.startswith(('mitv://', 'rtmp://')):
-            return (1, 0, SRC_RANK.get(L['src'], 9))
-        # 4) 运营商IPTV IP段(39.134/111.2/101.35 等直连) - 电视上通常可用
+            return (1, tier, 0, 0, SRC_RANK.get(L['src'], 9))
+        # 5) 运营商IPTV IP段(39.134/111.2/101.35 等直连) - 电视上通常可用
         if re.match(r'https?://(39\.134|111\.2\.185|101\.35|125\.|183\.)', url):
-            return (1, L['latency'], SRC_RANK.get(L['src'], 9))
-        # 5) 其余未验证的 m3u8
-        return (2, L['latency'], SRC_RANK.get(L['src'], 9))
+            return (1, tier, 1, L['latency'], SRC_RANK.get(L['src'], 9))
+        # 6) 其余未验证的 m3u8
+        return (2, tier, 0, L['latency'], SRC_RANK.get(L['src'], 9))
 
     for key, ch in channels.items():
         ch['lines'].sort(key=line_score)
@@ -178,6 +188,7 @@ def build():
     verified_lines = sum(1 for c in channels.values() for l in c['lines'] if l['ok'])
     group_count = defaultdict(int)
     for c in channels.values(): group_count[c['group']] += 1
+    tier_count = quality.summary(q)  # 0 优质 / 1 常规 / 2 冷藏
 
     # 失败回退(需求4): 若本次频道数异常塌陷(空或较上次骤降>50%), 保留上次成功的全部直播产物
     LIVE_OUTPUTS = ['subscriptions/iptv_own.json', 'subscriptions/iptv_own.m3u',
@@ -252,6 +263,14 @@ def build():
         f'| 总线路数 | {total_lines} |',
         f'| 实测可播频道 | {verified_channels} |',
         f'| 实测可播线路 | {verified_lines} |', '',
+        '## 质量轮转', '',
+        '> 线路按时序质量分三档，排序时优质优先、质量不佳（冷藏）一律置末尾：', '',
+        '| 档位 | 判定 | 线路数 | 扫描频率 |', '|---|---|---|---|',
+        '| 🟢 优质 | 连续成功 ≥3 次 | ' + str(tier_count[0]) + ' | 每日 |',
+        '| ⚪ 常规 | 新线路/成败交替 | ' + str(tier_count[1]) + ' | 每日 |',
+        '| 🔴 冷藏(质量不佳) | 连续失败 ≥3 次 | ' + str(tier_count[2]) + ' | 每周日复扫一次 |', '',
+        '> 日常探测跳过冷藏线路以节省时间；每周日（UTC）复扫全部线路，',
+        '> 冷藏线路连续成功即自动"复活"回归常规/优质并重新靠前。台账见 `data/live_line_quality.json`。', '',
         '> 注意：`mitv://` 为小米电视专用协议、`rtmp://` 需专用内核，curl 无法探测，',
         '> 但在这台小米电视上可正常播放，故予以保留并标注。', '',
         '## 分组统计', '',

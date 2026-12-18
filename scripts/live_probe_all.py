@@ -19,6 +19,7 @@ DATA = os.path.join(BASE, 'data')
 UA = 'Mozilla/5.0 (Linux; Android 10)'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import normalize_channel_name, safety_valve
+import live_quality as quality
 
 SOURCE_FILES = [
     ('老刘备', 'liucn_tvlive.txt'),
@@ -90,8 +91,28 @@ def run():
         for n, u in parse(open(fp, encoding='utf-8', errors='replace').read()):
             if u.startswith('http') and '.m3u8' in u and '[' not in u:
                 allch[norm(n)].append({'src': src, 'name': n, 'url': u})
-    items = [(ch, v) for ch, vs in allch.items() for v in vs]
-    print(f'待测线路: {len(items)}')
+    all_items = [(ch, v) for ch, vs in allch.items() for v in vs]
+
+    # 质量轮转: 日常跳过"冷藏"线路(连续失败多次), 周扫日全量复扫看是否复活
+    q = quality.load()
+    weekly = quality.is_weekly()
+    probe_path = os.path.join(DATA, 'live_channel_probe.json')
+    old_detail = {}
+    if os.path.exists(probe_path):
+        try:
+            for x in json.load(open(probe_path, encoding='utf-8')):
+                old_detail[x['url']] = x
+        except Exception:
+            pass
+
+    if weekly:
+        items = all_items
+        print(f'【周扫模式】复扫全部线路: {len(items)}')
+    else:
+        items = [(ch, v) for ch, v in all_items
+                 if quality.should_probe(v['url'], q, weekly=False)]
+        skipped = len(all_items) - len(items)
+        print(f'待测线路: {len(items)} (日常跳过冷藏线路 {skipped} 条，周扫日复扫)')
 
     results = []
     with ThreadPoolExecutor(max_workers=24) as ex:
@@ -105,19 +126,39 @@ def run():
     print(f'可播线路: {ok_n}/{len(results)} ({rate*100:.1f}%) | 覆盖频道: {len(ok_ch)}')
 
     # 思路2-安全阀: 探测结果异常(线路为空或可播率过低)时判为网络故障, 保留上次成功的探测结果
-    probe_path = os.path.join(DATA, 'live_channel_probe.json')
     if len(results) < 20 or rate < 0.01:
         if os.path.exists(probe_path) and os.path.getsize(probe_path) > 100:
             print(f'  ⚠ 探测异常(线路={len(results)} 可播率={rate*100:.1f}%)，保留上次成功的探测结果')
             return
         print('  ⚠ 探测异常且无历史结果，本次照常写入')
 
+    # 更新质量台账(仅本次实际探测的线路)
+    # 同一 URL 常被多个频道引用, 按 URL 去重后再计次, 避免单次探测被重复累加
+    # 导致"连续成功≥3次"实际一次达成。
+    before = quality.summary(q)
+    seen_urls = {}
+    for ch, v, ok, lat, code in results:
+        seen_urls.setdefault(v['url'], ok)
+    quality.update(list(seen_urls.items()), q)
+    quality.save(q)
+    after = quality.summary(q)
+    print(f'质量台账: 优质 {before[0]}→{after[0]} | 常规 {before[1]}→{after[1]} | 冷藏 {before[2]}→{after[2]}')
+
     detail = [{'channel': ch, 'src': v['src'], 'name': v['name'], 'url': v['url'],
                'ok': ok, 'latency': lat, 'code': code} for ch, v, ok, lat, code in results]
+    # 被跳过的冷藏线路: 沿用上次探测记录, 保证 build 仍能看到它们并排在末尾
+    probed_urls = {v['url'] for ch, v, ok, lat, code in results}
+    for ch, v in all_items:
+        if v['url'] in probed_urls: continue
+        old = old_detail.get(v['url'])
+        detail.append({'channel': ch, 'src': v['src'],'name': v['name'], 'url': v['url'],
+                       'ok': old.get('ok', False) if old else False,
+                       'latency': old.get('latency', 99) if old else 99,
+                       'code': old.get('code', 0) if old else 0})
     os.makedirs(DATA, exist_ok=True)
     json.dump(detail, open(probe_path, 'w', encoding='utf-8'),
               ensure_ascii=False, indent=2)
-    print('已保存 data/live_channel_probe.json')
+    print(f'已保存 data/live_channel_probe.json ({len(detail)} 条)')
 
 if __name__ == '__main__':
     run()

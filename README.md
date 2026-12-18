@@ -63,7 +63,10 @@
 | 实测可播精选 | `https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/iptv_verified.m3u` |
 | 短效源 m3u | `https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/live_unstable.m3u` |
 
-> 稳定源每条频道保留多条线路并按可用性排序：实测可播优先 → 电视专用协议(mitv/rtmp) → 运营商直连 → 普通 m3u8 → 带鉴权参数的排最后。`mitv://` 为小米电视专用协议，自动探测工具测不出但在电视上可播，已保留。
+> 稳定源每条频道保留多条线路并**按质量轮转排序**：优质线路（连续成功≥3次）最优先 → 实测可播 → 电视专用协议(mitv/rtmp) → 运营商直连 → 普通 m3u8 → 带鉴权参数 → **冷藏线路（连续失败≥3次，一律置末尾）**。`mitv://` 为小米电视专用协议，自动探测工具测不出但在电视上可播，已保留。
+>
+> **质量轮转**：线路按时序质量分三档（优质/常规/冷藏），日常探测跳过冷藏线路以节省时间；每周日（UTC）全量复扫一次，冷藏线路连续成功即自动"复活"回归前排。台账见 `data/live_line_quality.json`。
+>
 > 短效源**已去重**且完全独立存放，不参与每日扫描，避免电视端误选几小时就过期的线路。央视频频道需要重新签发时才更新，刷新后记得清 CDN 缓存。vbskycn/iptv 的 `iptv4.txt` 作为上游备用纳入每日探测，但来源优先级最低——同频道有其他可播线路时不会抢占前排。详细统计见 [`reports/live_own_report.md`](reports/live_own_report.md)。
 
 ---
