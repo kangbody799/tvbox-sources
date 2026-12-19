@@ -141,15 +141,12 @@ NewTV金牌综艺,http://39.134.66.66/PLTV/88888888/224/3221225525/index.m3u8
 咪咕视频16,http://39.134.66.66/PLTV/88888888/224/3221225658/index.m3u8
 咪咕视频 30M2160HDR,http://39.134.66.66/PLTV/88888888/224/3221225655/index.m3u8
 咪咕音乐,http://[2409:8087:1a01:df::4077]/PLTV/88888888/224/3221225904/index.m3u8
-哈尔滨娱乐,https://stream.hrbtv.net/ylpd/sd/live.m3u8
-哈尔滨娱乐「vbsky备用」,http://stream.hrbtv.net/ylpd/sd/live.m3u8?zheild
+哈尔滨娱乐,http://stream.hrbtv.net/ylpd/sd/live.m3u8?zheild
+哈尔滨娱乐「vbsky备用」,https://stream.hrbtv.net/ylpd/sd/live.m3u8
 哈尔滨娱乐「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225699/index.m3u8
-哈尔滨影视,http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild
-哈尔滨影视「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225700/index.m3u8
-哈尔滨新闻综合,http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
-哈尔滨新闻综合「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225684/index.m3u8
-哈尔滨生活,http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
-哈尔滨生活「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225698/index.m3u8
+哈尔滨影视,http://39.134.66.66/PLTV/88888888/224/3221225700/index.m3u8
+哈尔滨新闻综合,http://39.134.66.66/PLTV/88888888/224/3221225684/index.m3u8
+哈尔滨生活,http://39.134.66.66/PLTV/88888888/224/3221225698/index.m3u8
 哈尔滨资讯,http://stream.hrbtv.net/zxpd/sd/live.m3u8
 哈尔滨资讯「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225697/index.m3u8
 大庆公共,http://39.134.66.66/PLTV/88888888/224/3221225734/index.m3u8
