@@ -1,7 +1,7 @@
 {
-  "built_at": "2026-12-20 21:52:02 CST",
-  "total_channels": 1175,
-  "verified_channels": 296,
+  "built_at": "2026-12-21 14:30:13 CST",
+  "total_channels": 1302,
+  "verified_channels": 339,
   "channels": {
     "浙江卫视": {
       "name": "浙江卫视",
@@ -20,17 +20,6 @@
         },
         {
           "url": "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "浙江卫视",
-          "raw_group": "卫视频道",
-          "probed": true,
-          "ok": true,
-          "latency": 0.31,
-          "code": 200,
-          "tier": 0
-        },
-        {
-          "url": "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8",
           "src": "vbsky备用",
           "raw_name": "浙江卫视",
           "raw_group": "卫视频道",
@@ -118,6 +107,28 @@
           "tier": 1
         },
         {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225744/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://101.35.240.114:88/live.php?id=浙江卫视",
           "src": "Kimentanm",
           "raw_name": "浙江卫视",
@@ -136,6 +147,61 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://183.207.249.34/PLTV/4/224/3221227393/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江卫视",
+          "raw_group": "其他",
+          "probed": false,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "浙江卫视",
+          "raw_group": "卫视频道",
+          "probed": false,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 0
+        },
+        {
+          "url": "http://223.110.245.143/ott.js.chinamobile.com/PLTV/3/224/3221227483/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221227393/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.254.210:6610/cntv/live1/zhejiangstv/zhejiangstv/1.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
           "code": 0,
           "tier": 1
         },
@@ -162,13 +228,35 @@
           "tier": 1
         },
         {
+          "url": "http://112.25.48.68/live/program/live/zjwshd/4000000/mnf.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江卫视",
+          "raw_group": "其他",
+          "probed": false,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.243.173/PLTV/3/224/3221227215/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江卫视",
+          "raw_group": "其他",
+          "probed": false,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://58.248.112.205:8006/GD_CUCC/G_ZHEJIANG-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHdr3tmmw%2BL49D6e6Yw0TfYx4NHMHVaPey3ntJx7niV8g&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
           "src": "范明明",
           "raw_name": "浙江卫视",
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.38,
+          "latency": 0.07,
           "code": 404,
           "tier": 2
         },
@@ -245,6 +333,17 @@
           "tier": 1
         },
         {
+          "url": "http://74.91.26.218:82/live/cctv13hd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-13",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.79,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://[2409:8087:2001:20:2800:0:df6e:eb17]:80/ott.mobaibox.com/PLTV/4/224/3221227387/index.m3u8",
           "src": "老刘备",
           "raw_name": "CCTV-13 新闻",
@@ -317,6 +416,17 @@
           "tier": 0
         },
         {
+          "url": "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-1",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.13,
+          "code": 200,
+          "tier": 1
+        },
+        {
           "url": "mitv://generationnexxxt.com:19806/f1e3bc8a344e49dab603272c8fd2641e",
           "src": "老刘备",
           "raw_name": "CCTV1",
@@ -336,6 +446,39 @@
           "ok": false,
           "latency": 99,
           "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://69.30.245.50/live/cctv1.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-1",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.77,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://74.91.26.218:82/live/cctv1hd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-1",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.77,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://198.204.240.250:82/live/cctv1.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-1",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.15,
+          "code": 301,
           "tier": 1
         },
         {
@@ -376,9 +519,9 @@
           "src": "范明明",
           "raw_name": "CCTV-1 综合",
           "raw_group": "央视备用",
-          "probed": true,
+          "probed": false,
           "ok": false,
-          "latency": 0.33,
+          "latency": 99,
           "code": 0,
           "tier": 2
         },
@@ -440,6 +583,17 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://74.91.26.218:82/live/cctv2hd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-2",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.78,
           "code": 0,
           "tier": 1
         },
@@ -534,6 +688,17 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://74.91.26.218:82/live/cctv3hd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-3",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.78,
           "code": 0,
           "tier": 1
         },
@@ -639,6 +804,17 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://74.91.26.218:82/live/cctv4hd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-4亚洲",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.79,
           "code": 0,
           "tier": 1
         },
@@ -836,6 +1012,17 @@
           "tier": 1
         },
         {
+          "url": "https://myip.pdtvhd.com/Sports/streams/CCTV5pul.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-5+",
+          "raw_group": "其他",
+          "probed": false,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://58.248.112.205:8006/GD_CUCC/G_CCTV-5-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHfjI6wzwX5YlP5VGDtCFYEotN86kueV3HZoMvTL28BOV&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
           "src": "范明明",
           "raw_name": "CCTV-5 体育",
@@ -952,6 +1139,28 @@
           "tier": 1
         },
         {
+          "url": "http://69.30.245.50/live/cctv6.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-6",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.82,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://198.204.240.250:82/live/cctv6.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-6",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.21,
+          "code": 301,
+          "tier": 1
+        },
+        {
           "url": "http://[2409:8087:2001:20:2800:0:df6e:eb14]:80/ott.mobaibox.com/PLTV/4/224/3221228123/index.m3u8",
           "src": "老刘备",
           "raw_name": "CCTV-6 电影",
@@ -1046,6 +1255,17 @@
           "tier": 1
         },
         {
+          "url": "http://74.91.26.218:82/live/cctv7hd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-7",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.76,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://[2409:8087:2001:20:2800:0:df6e:eb12]:80/ott.mobaibox.com/PLTV/4/224/3221227690/index.m3u8",
           "src": "老刘备",
           "raw_name": "CCTV-7 国防军事",
@@ -1107,6 +1327,17 @@
           "tier": 0
         },
         {
+          "url": "http://gmxw.7766.org:808/hls/96/index.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "CCTV8",
+          "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.07,
+          "code": 200,
+          "tier": 1
+        },
+        {
           "url": "mitv://generationnexxxt.com:19806/7c422f17b94c47928316bba288c64a25",
           "src": "老刘备",
           "raw_name": "CCTV8",
@@ -1125,6 +1356,17 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://74.91.26.218:82/live/cctv8hd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-8",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.79,
           "code": 0,
           "tier": 1
         },
@@ -1188,9 +1430,9 @@
           "src": "范明明",
           "raw_name": "CCTV-8 电视剧",
           "raw_group": "央视备用",
-          "probed": true,
+          "probed": false,
           "ok": false,
-          "latency": 0.01,
+          "latency": 99,
           "code": 0,
           "tier": 2
         },
@@ -1221,6 +1463,17 @@
           "latency": 0.77,
           "code": 200,
           "tier": 0
+        },
+        {
+          "url": "https://xykt-fix.github.io/Y77.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-9",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.74,
+          "code": 200,
+          "tier": 1
         },
         {
           "url": "mitv://generationnexxxt.com:19806/1d25488429514e78ab4d100819bece3e",
@@ -1339,6 +1592,17 @@
           "tier": 1
         },
         {
+          "url": "http://74.91.26.218:82/live/cctv10hd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-10",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.77,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://[2409:8087:2001:20:2800:0:df6e:eb20]:80/ott.mobaibox.com/PLTV/4/224/3221228286/index.m3u8",
           "src": "老刘备",
           "raw_name": "CCTV-10 科教",
@@ -1429,6 +1693,17 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://74.91.26.218:82/live/cctv11hd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-11",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.78,
           "code": 0,
           "tier": 1
         },
@@ -1538,6 +1813,17 @@
           "tier": 1
         },
         {
+          "url": "http://74.91.26.218:82/live/cctv12hd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-12",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.77,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://[2409:8087:2001:20:2800:0:df6e:eb22]:80/ott.mobaibox.com/PLTV/4/224/3221228401/index.m3u8",
           "src": "老刘备",
           "raw_name": "CCTV-12 社会与法",
@@ -1632,6 +1918,17 @@
           "tier": 1
         },
         {
+          "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-14",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.76,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://[2409:8087:2001:20:2800:0:df6e:eb23]:80/ott.mobaibox.com/PLTV/4/224/3221228292/index.m3u8",
           "src": "老刘备",
           "raw_name": "CCTV-14 少儿",
@@ -1704,17 +2001,6 @@
           "tier": 0
         },
         {
-          "url": "http://gmxw.7766.org:808/hls/102/index.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "CCTV15",
-          "raw_group": "央视频道",
-          "probed": true,
-          "ok": true,
-          "latency": 2.75,
-          "code": 200,
-          "tier": 1
-        },
-        {
           "url": "mitv://generationnexxxt.com:19806/8914df6967f546eb8cf20ea35946ad8d",
           "src": "老刘备",
           "raw_name": "CCTV15",
@@ -1733,6 +2019,17 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://74.91.26.218:82/live/cctv15hd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-15",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.79,
           "code": 0,
           "tier": 1
         },
@@ -1903,6 +2200,39 @@
           "tier": 1
         },
         {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225698/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "天津卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225739/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "天津卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://183.207.249.12/PLTV/4/224/3221225808/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "天津卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://101.35.240.114:88/live.php?id=天津卫视",
           "src": "Kimentanm",
           "raw_name": "天津卫视",
@@ -1910,6 +2240,83 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://112.25.48.68/live/program/live/tjwshd/4000000/mnf.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "天津卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://117.169.120.140:8080/live/hdtianjinstv/.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "天津卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.243.170/PLTV/3/224/3221227212/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "天津卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.155/ott.js.chinamobile.com/PLTV/3/224/3221227382/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "天津卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.165/ott.js.chinamobile.com/PLTV/3/224/3221227407/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "天津卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.170/PLTV/3/224/3221227212/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "天津卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225808/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "天津卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
           "code": 0,
           "tier": 1
         },
@@ -2014,7 +2421,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.38,
+          "latency": 0.08,
           "code": 404,
           "tier": 2
         },
@@ -2025,8 +2432,8 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.01,
-          "code": 0,
+          "latency": 0.03,
+          "code": 403,
           "tier": 2
         },
         {
@@ -2046,6 +2453,17 @@
       "name": "黑龙江卫视",
       "group": "卫视",
       "lines": [
+        {
+          "url": "https://idclive.hljtv.com:4430/live/hljws_own.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "黑龙江卫视",
+          "raw_group": "卫视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.35,
+          "code": 200,
+          "tier": 1
+        },
         {
           "url": "mitv://generationnexxxt.com:19806/2f690600a9454710b15b0e90853268c3",
           "src": "老刘备",
@@ -2130,6 +2548,61 @@
           "tier": 1
         },
         {
+          "url": "http://39.134.39.37/PLTV/88888888/224/3221226209/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "辽宁卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225735/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "辽宁卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://125.210.152.18:9090/live/LNWSHD_H265.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "辽宁卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://183.207.249.12/PLTV/4/224/3221225802/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "辽宁卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://183.207.249.71/PLTV/3/224/3221225566/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "辽宁卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.07,
+          "code": 302,
+          "tier": 1
+        },
+        {
           "url": "http://101.35.240.114:88/live.php?id=辽宁卫视",
           "src": "Kimentanm",
           "raw_name": "辽宁卫视",
@@ -2137,6 +2610,39 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225696/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "辽宁卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://112.25.48.68/live/program/live/lnwshd/4000000/mnf.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "辽宁卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221227410/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "辽宁卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
           "code": 0,
           "tier": 1
         },
@@ -2307,8 +2813,8 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.38,
-          "code": 404,
+          "latency": 0.04,
+          "code": 0,
           "tier": 2
         },
         {
@@ -2318,8 +2824,8 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.32,
-          "code": 0,
+          "latency": 0.4,
+          "code": 404,
           "tier": 2
         },
         {
@@ -2351,6 +2857,50 @@
           "tier": 1
         },
         {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225702/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江苏卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225743/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江苏卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://183.207.249.34/PLTV/4/224/3221227402/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江苏卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226200/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江苏卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.02,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://101.35.240.114:88/live.php?id=江苏卫视",
           "src": "Kimentanm",
           "raw_name": "江苏卫视",
@@ -2369,6 +2919,50 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://112.25.48.68/live/program/live/jswshd/4000000/mnf.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江苏卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://117.169.120.140:8080/live/hdjiangsustv/.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江苏卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221227439/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江苏卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.170/PLTV/3/224/3221227255/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江苏卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
           "code": 0,
           "tier": 1
         },
@@ -2401,7 +2995,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.4,
+          "latency": 0.07,
           "code": 404,
           "tier": 2
         },
@@ -2412,8 +3006,8 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.04,
-          "code": 0,
+          "latency": 0.03,
+          "code": 403,
           "tier": 2
         },
         {
@@ -2434,17 +3028,6 @@
       "group": "卫视",
       "lines": [
         {
-          "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0",
-          "src": "vbsky备用",
-          "raw_name": "江西卫视",
-          "raw_group": "卫视频道",
-          "probed": true,
-          "ok": true,
-          "latency": 2.55,
-          "code": 200,
-          "tier": 1
-        },
-        {
           "url": "mitv://generationnexxxt.com:19806/d3548b106a7d45b4972427c3a75135ab",
           "src": "老刘备",
           "raw_name": "江西卫视",
@@ -2456,6 +3039,61 @@
           "tier": 1
         },
         {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225705/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江西卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225746/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江西卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://183.207.249.11/PLTV/3/224/3221225536/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江西卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://183.207.249.15/PLTV/4/224/3221225798/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江西卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://125.210.152.18:9090/live/JXWSHD_H265.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江西卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://101.35.240.114:88/live.php?id=江西卫视",
           "src": "Kimentanm",
           "raw_name": "江西卫视",
@@ -2463,6 +3101,50 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://112.25.48.68/live/program/live/jxwshd/4000000/mnf.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江西卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.170/PLTV/3/224/3221225536/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江西卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.254.199:6610/cntv/live1/jiangxistv/jiangxistv/1.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江西卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://117.169.120.140:8080/live/jiangxistv/.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江西卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
           "code": 0,
           "tier": 1
         },
@@ -2539,6 +3221,39 @@
           "tier": 1
         },
         {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225697/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "山东卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225738/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "山东卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://125.210.152.18:9090/live/SDWSHD_H265.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "山东卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://101.35.240.114:88/live.php?id=山东卫视",
           "src": "Kimentanm",
           "raw_name": "山东卫视",
@@ -2557,6 +3272,61 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.254.207:6610/cntv/live1/HD-2500k-1080P-shandongstv/HD-2500k-1080P-shandongstv/1.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "山东卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://117.169.120.140:8080/live/hdshandongstv/.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "山东卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.243.171/PLTV/3/224/3221227258/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "山东卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.139/PLTV/4/224/3221227448/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "山东卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.149/ott.js.chinamobile.com/PLTV/3/224/3221225804/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "山东卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.02,
           "code": 0,
           "tier": 1
         },
@@ -2683,8 +3453,8 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.33,
-          "code": 0,
+          "latency": 0.02,
+          "code": 403,
           "tier": 2
         },
         {
@@ -2755,7 +3525,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.38,
+          "latency": 0.07,
           "code": 404,
           "tier": 2
         },
@@ -2767,7 +3537,7 @@
           "probed": true,
           "ok": false,
           "latency": 0.02,
-          "code": 0,
+          "code": 403,
           "tier": 2
         },
         {
@@ -2792,6 +3562,17 @@
           "src": "vbsky备用",
           "raw_name": "湖南卫视",
           "raw_group": "卫视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 1.37,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "湖南卫视",
+          "raw_group": "其他",
           "probed": true,
           "ok": true,
           "latency": 1.37,
@@ -2882,7 +3663,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.38,
+          "latency": 0.06,
           "code": 404,
           "tier": 2
         },
@@ -2893,8 +3674,8 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.05,
-          "code": 0,
+          "latency": 0.02,
+          "code": 403,
           "tier": 2
         },
         {
@@ -2915,6 +3696,17 @@
       "group": "卫视",
       "lines": [
         {
+          "url": "http://gmxw.7766.org:808/hls/45/index.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "深圳卫视",
+          "raw_group": "卫视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.08,
+          "code": 200,
+          "tier": 1
+        },
+        {
           "url": "mitv://generationnexxxt.com:19806/b8c8ef10f65649c9a43388d771203f61",
           "src": "老刘备",
           "raw_name": "深圳卫视",
@@ -2922,6 +3714,61 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://39.134.24.166/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226205/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "深圳卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://39.134.39.39/PLTV/88888888/224/3221226199/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "深圳卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225700/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "深圳卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225741/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "深圳卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://183.207.249.37/PLTV/4/224/3221227307/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "深圳卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
           "code": 0,
           "tier": 1
         },
@@ -2944,6 +3791,61 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://112.25.48.68/live/program/live/szwshd/4000000/mnf.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "深圳卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.139/PLTV/4/224/3221227307/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "深圳卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225741/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "深圳卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://117.169.120.140:8080/live/hdshenzhenstv/.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "深圳卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.243.171/PLTV/3/224/3221227217/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "深圳卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
           "code": 0,
           "tier": 1
         },
@@ -3186,17 +4088,6 @@
           "tier": 1
         },
         {
-          "url": "http://101.35.240.114:88/live.php?id=重庆卫视4K",
-          "src": "Kimentanm",
-          "raw_name": "重庆卫视4K",
-          "raw_group": "4K8K频道",
-          "probed": false,
-          "ok": false,
-          "latency": 99,
-          "code": 0,
-          "tier": 1
-        },
-        {
           "url": "http://[2409:8087:2001:20:2800:0:df6e:eb09]:80/ott.mobaibox.com/PLTV/4/224/3221228133/index.m3u8",
           "src": "老刘备",
           "raw_name": "重庆卫视",
@@ -3225,7 +4116,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.39,
+          "latency": 0.06,
           "code": 404,
           "tier": 2
         },
@@ -3254,6 +4145,61 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225664/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "云南卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221225591/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "云南卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221225838/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "云南卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.173/PLTV/4/224/3221225838/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "云南卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "https://hwapi.yunshicloud.com/8xughf/e0bx15.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "云南卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
           "code": 0,
           "tier": 1
         },
@@ -3433,6 +4379,17 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.147/ott.js.chinamobile.com/PLTV/3/224/3221226799/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "五星体育",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
           "code": 0,
           "tier": 1
         },
@@ -7377,13 +8334,24 @@
           "tier": 1
         },
         {
+          "url": "http://74.91.26.218:82/live/cctv16hd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-16",
+          "raw_group": "其他",
+          "probed": false,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://58.248.112.205:8006/GD_CUCC/G_CCTV-16-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHVSIaGkZ%2BPhCYgvTlbbof9eVHtMQrYKMhXfF9Bgs%2FQgY&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
           "src": "范明明",
           "raw_name": "CCTV-16 奥林匹克",
           "raw_group": "央视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.39,
+          "latency": 0.08,
           "code": 404,
           "tier": 2
         },
@@ -7394,7 +8362,7 @@
           "raw_group": "百事通",
           "probed": true,
           "ok": false,
-          "latency": 8.0,
+          "latency": 8.01,
           "code": 0,
           "tier": 2
         }
@@ -7404,6 +8372,28 @@
       "name": "CCTV-4K",
       "group": "4K8K",
       "lines": [
+        {
+          "url": "http://198.204.240.250:82/live/cctv4k.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-4K",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.03,
+          "code": 301,
+          "tier": 1
+        },
+        {
+          "url": "http://192.151.150.154/live/cctv8k.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-8K",
+          "raw_group": "其他",
+          "probed": false,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
         {
           "url": "http://111.2.185.168/fjnetv51.live.bestvcdn.com.cn/D_bestvfreekey-showto_D/live/program/live/cctv4k/15000000/mnf.m3u8",
           "src": "老刘备",
@@ -7490,7 +8480,7 @@
           "raw_group": "百事通",
           "probed": true,
           "ok": false,
-          "latency": 8.0,
+          "latency": 8.01,
           "code": 0,
           "tier": 2
         }
@@ -7507,7 +8497,7 @@
           "raw_group": "百事通",
           "probed": true,
           "ok": false,
-          "latency": 8.0,
+          "latency": 8.01,
           "code": 0,
           "tier": 2
         }
@@ -7913,9 +8903,9 @@
           "src": "老刘备",
           "raw_name": "黑龙江卫视 8M",
           "raw_group": "百事通",
-          "probed": true,
+          "probed": false,
           "ok": false,
-          "latency": 8.0,
+          "latency": 99,
           "code": 0,
           "tier": 2
         }
@@ -8032,9 +9022,9 @@
           "src": "老刘备",
           "raw_name": "河南卫视 8M",
           "raw_group": "百事通",
-          "probed": true,
+          "probed": false,
           "ok": false,
-          "latency": 8.0,
+          "latency": 99,
           "code": 0,
           "tier": 2
         }
@@ -8493,7 +9483,7 @@
           "raw_group": "百事通",
           "probed": true,
           "ok": false,
-          "latency": 8.0,
+          "latency": 8.01,
           "code": 0,
           "tier": 2
         }
@@ -9168,6 +10158,17 @@
           "tier": 0
         },
         {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江新闻",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.6,
+          "code": 200,
+          "tier": 0
+        },
+        {
           "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8",
           "src": "vbsky备用",
           "raw_name": "浙江新闻",
@@ -9362,6 +10363,17 @@
           "tier": 0
         },
         {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江国际",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.8,
+          "code": 200,
+          "tier": 0
+        },
+        {
           "url": "http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8",
           "src": "vbsky备用",
           "raw_name": "浙江国际",
@@ -9371,6 +10383,17 @@
           "latency": 1.34,
           "code": 200,
           "tier": 0
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江国际",
+          "raw_group": "其他",
+          "probed": false,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 1
         }
       ]
     },
@@ -9640,6 +10663,17 @@
           "latency": 4.21,
           "code": 200,
           "tier": 0
+        },
+        {
+          "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "余姚新闻综合",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
         }
       ]
     },
@@ -9674,6 +10708,17 @@
           "src": "vbsky备用",
           "raw_name": "余姚姚江文化",
           "raw_group": "地方频道",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "余姚姚江文化",
+          "raw_group": "其他",
           "probed": true,
           "ok": false,
           "latency": 8.0,
@@ -9990,17 +11035,6 @@
       "group": "卫视",
       "lines": [
         {
-          "url": "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8",
-          "src": "vbsky备用",
-          "raw_name": "甘肃卫视",
-          "raw_group": "卫视频道",
-          "probed": true,
-          "ok": true,
-          "latency": 2.79,
-          "code": 200,
-          "tier": 1
-        },
-        {
           "url": "http://101.35.240.114:88/live.php?id=甘肃卫视",
           "src": "Kimentanm",
           "raw_name": "甘肃卫视",
@@ -10029,7 +11063,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.39,
+          "latency": 0.07,
           "code": 404,
           "tier": 2
         },
@@ -10040,8 +11074,8 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.05,
-          "code": 0,
+          "latency": 0.02,
+          "code": 403,
           "tier": 2
         },
         {
@@ -10062,6 +11096,28 @@
       "group": "卫视",
       "lines": [
         {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225728/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "贵州卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://125.210.152.18:9090/live/GZWSHD_H265.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "贵州卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://101.35.240.114:88/live.php?id=贵州卫视",
           "src": "Kimentanm",
           "raw_name": "贵州卫视",
@@ -10073,13 +11129,13 @@
           "tier": 1
         },
         {
-          "url": "http://101.35.240.114:88/live.php?id=贵州卫视4K",
-          "src": "Kimentanm",
-          "raw_name": "贵州卫视4K",
-          "raw_group": "4K8K频道",
-          "probed": false,
+          "url": "http://223.110.245.149/ott.js.chinamobile.com/PLTV/3/224/3221225787/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "贵州卫视",
+          "raw_group": "其他",
+          "probed": true,
           "ok": false,
-          "latency": 99,
+          "latency": 8.0,
           "code": 0,
           "tier": 1
         },
@@ -10117,13 +11173,24 @@
           "tier": 1
         },
         {
+          "url": "https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "贵州卫视",
+          "raw_group": "其他",
+          "probed": false,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://58.248.112.205:8006/GD_CUCC/G_GUIZHOU-CQ.m3u8?Authinfo=3iRp8RZG1d3hGsaPmj%2FtHWs5lc8HFQLTI9VPV%2F62TTuRQN%2BYLDq5f9pmexwERDLi&p=GITV&area=GD_CUCC&mac=d4:38:44:a5:72:8b",
           "src": "范明明",
           "raw_name": "贵州卫视",
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.41,
+          "latency": 0.09,
           "code": 404,
           "tier": 2
         },
@@ -10134,8 +11201,8 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.0,
-          "code": 0,
+          "latency": 0.03,
+          "code": 403,
           "tier": 2
         },
         {
@@ -10346,7 +11413,7 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.38,
+          "latency": 0.06,
           "code": 404,
           "tier": 2
         },
@@ -10357,8 +11424,8 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 0.02,
-          "code": 0,
+          "latency": 0.03,
+          "code": 403,
           "tier": 2
         },
         {
@@ -10571,7 +11638,7 @@
           "raw_group": "咪咕移动",
           "probed": true,
           "ok": false,
-          "latency": 8.0,
+          "latency": 8.01,
           "code": 0,
           "tier": 2
         }
@@ -11086,6 +12153,17 @@
           "tier": 0
         },
         {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225667/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "内蒙古卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://101.35.240.114:88/live.php?id=内蒙古卫视",
           "src": "Kimentanm",
           "raw_name": "内蒙古卫视",
@@ -11093,6 +12171,50 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.173/PLTV/4/224/3221225836/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "内蒙古卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://1.24.190.98:10080/hls/39/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "内蒙古卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://110.19.156.172:9901/tsfile/live/1003_1.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "内蒙古卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://117.169.120.140:8080/live/neimenggustv/.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "内蒙古卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
           "code": 0,
           "tier": 1
         },
@@ -11136,8 +12258,8 @@
           "raw_group": "卫视高清",
           "probed": true,
           "ok": false,
-          "latency": 0.76,
-          "code": 403,
+          "latency": 0.01,
+          "code": 0,
           "tier": 2
         },
         {
@@ -11147,7 +12269,7 @@
           "raw_group": "卫视备用",
           "probed": true,
           "ok": false,
-          "latency": 1.92,
+          "latency": 0.33,
           "code": 0,
           "tier": 2
         },
@@ -11169,6 +12291,61 @@
       "group": "卫视",
       "lines": [
         {
+          "url": "http://183.207.248.11/PLTV/4/224/3221225842/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "宁夏卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.06,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "宁夏卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225842/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "宁夏卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://117.169.120.140:8080/live/ningxiastv/.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "宁夏卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://112.25.48.68/live/program/live/nxws/1300000/mnf.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "宁夏卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001074/index.m3u8",
           "src": "老刘备",
           "raw_name": "宁夏卫视",
@@ -11180,7 +12357,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "宁夏卫视",
           "raw_group": "卫视频道",
@@ -11202,7 +12379,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "宁夏卫视",
           "raw_group": "卫视频道",
@@ -11275,6 +12452,17 @@
       "group": "卫视",
       "lines": [
         {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225727/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "青海卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.02,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://101.35.240.114:88/live.php?id=青海卫视",
           "src": "Kimentanm",
           "raw_name": "青海卫视",
@@ -11282,6 +12470,28 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "https://hls-qhmh.lanzhousobey.cn/qhmh/mhds.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "青海卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.17,
+          "code": 404,
+          "tier": 1
+        },
+        {
+          "url": "http://112.25.48.68/live/program/live/qhws/1300000/mnf.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "青海卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
           "code": 0,
           "tier": 1
         },
@@ -11465,7 +12675,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "山西卫视",
           "raw_group": "卫视频道",
@@ -11476,7 +12686,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "山西卫视",
           "raw_group": "卫视频道",
@@ -11504,6 +12714,17 @@
       "group": "卫视",
       "lines": [
         {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225729/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "陕西卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://101.35.240.114:88/live.php?id=陕西卫视",
           "src": "Kimentanm",
           "raw_name": "陕西卫视",
@@ -11511,6 +12732,28 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://112.25.48.68/live/program/live/sxws/1300000/mnf.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "陕西卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.139/PLTV/4/224/3221227022/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "陕西卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
           "code": 0,
           "tier": 1
         },
@@ -11574,9 +12817,9 @@
           "src": "老刘备",
           "raw_name": "陕西卫视",
           "raw_group": "咪咕移动",
-          "probed": true,
+          "probed": false,
           "ok": false,
-          "latency": 8.0,
+          "latency": 99,
           "code": 0,
           "tier": 2
         }
@@ -11591,9 +12834,9 @@
           "src": "老刘备",
           "raw_name": "上海哈哈炫动",
           "raw_group": "咪咕移动",
-          "probed": true,
+          "probed": false,
           "ok": false,
-          "latency": 8.0,
+          "latency": 99,
           "code": 0,
           "tier": 2
         }
@@ -11649,6 +12892,28 @@
           "tier": 0
         },
         {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225723/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "西藏卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://183.207.249.16/PLTV/3/224/3221225523/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "西藏卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://101.35.240.114:88/live.php?id=西藏卫视",
           "src": "Kimentanm",
           "raw_name": "西藏卫视",
@@ -11656,6 +12921,17 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://117.169.120.140:8080/live/xizangstv/.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "西藏卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
           "code": 0,
           "tier": 1
         },
@@ -11699,6 +12975,28 @@
       "group": "卫视",
       "lines": [
         {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225725/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "新疆卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://183.207.249.15/PLTV/3/224/3221225523/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "新疆卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.02,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://101.35.240.114:88/live.php?id=新疆卫视",
           "src": "Kimentanm",
           "raw_name": "新疆卫视",
@@ -11706,6 +13004,28 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.243.136/PLTV/3/224/3221225523/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "新疆卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://112.25.48.68/live/program/live/xjws/1300000/mnf.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "新疆卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.02,
           "code": 0,
           "tier": 1
         },
@@ -11736,9 +13056,9 @@
           "src": "范明明",
           "raw_name": "新疆卫视",
           "raw_group": "卫视备用",
-          "probed": true,
+          "probed": false,
           "ok": false,
-          "latency": 0.01,
+          "latency": 99,
           "code": 0,
           "tier": 2
         },
@@ -11759,6 +13079,17 @@
       "name": "中国教育1",
       "group": "咪咕",
       "lines": [
+        {
+          "url": "http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV",
+          "src": "iptvorg备用",
+          "raw_name": "中国教育1",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.02,
+          "code": 0,
+          "tier": 1
+        },
         {
           "url": "http://39.134.66.66/PLTV/88888888/224/3221225563/index.m3u8",
           "src": "老刘备",
@@ -11799,6 +13130,17 @@
           "tier": 1
         },
         {
+          "url": "http://74.91.26.218:82/live/cctv17hd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CCTV-17",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.78,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://[2409:8087:2001:20:2800:0:df6e:eb17]:80/ott.mobaibox.com/PLTV/4/224/3221227592/index.m3u8",
           "src": "老刘备",
           "raw_name": "CCTV-17 农业农村",
@@ -11821,7 +13163,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "CCTV17",
           "raw_group": "央视频道",
@@ -11832,7 +13174,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "CCTV17",
           "raw_group": "央视频道",
@@ -11886,6 +13228,17 @@
           "src": "vbsky备用",
           "raw_name": "CGTN",
           "raw_group": "央视频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.09,
+          "code": 200,
+          "tier": 1
+        },
+        {
+          "url": "https://0472.org/hls/cgtn.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CGTN",
+          "raw_group": "其他",
           "probed": true,
           "ok": true,
           "latency": 0.09,
@@ -12407,6 +13760,17 @@
       "group": "地方",
       "lines": [
         {
+          "url": "http://125.210.152.18:9090/live/FHZW_1200.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "凤凰中文",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://101.35.240.114:88/phenix.php?id=fhzw",
           "src": "Kimentanm",
           "raw_name": "凤凰中文",
@@ -12414,6 +13778,39 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "凤凰中文",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.139/PLTV/3/224/3221226922/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "凤凰中文",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "凤凰中文",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.02,
           "code": 0,
           "tier": 1
         },
@@ -12435,6 +13832,17 @@
       "group": "地方",
       "lines": [
         {
+          "url": "http://125.210.152.18:9090/live/FHZX_1200.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "凤凰资讯",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://101.35.240.114:88/phenix.php?id=fhzx",
           "src": "Kimentanm",
           "raw_name": "凤凰资讯",
@@ -12442,6 +13850,17 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "凤凰资讯",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
           "code": 0,
           "tier": 1
         },
@@ -12470,6 +13889,17 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.136/PLTV/3/224/3221226975/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "凤凰香港",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
           "code": 0,
           "tier": 1
         },
@@ -12685,6 +14115,28 @@
       "group": "卫视",
       "lines": [
         {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225733/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "四川卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://125.210.152.18:9090/live/SCWSHD_H265.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "四川卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://101.35.240.114:88/live.php?id=四川卫视",
           "src": "Kimentanm",
           "raw_name": "四川卫视",
@@ -12703,6 +14155,28 @@
           "probed": false,
           "ok": false,
           "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221225814/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "四川卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://112.25.48.68/live/program/live/scws/1300000/mnf.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "四川卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
           "code": 0,
           "tier": 1
         },
@@ -12729,7 +14203,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "四川卫视",
           "raw_group": "卫视频道",
@@ -12740,7 +14214,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "四川卫视",
           "raw_group": "卫视频道",
@@ -12852,6 +14326,17 @@
       "group": "卫视",
       "lines": [
         {
+          "url": "http://223.110.245.139/PLTV/4/224/3221227008/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "康巴卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001313/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
           "src": "老刘备",
           "raw_name": "康巴卫视",
@@ -12919,6 +14404,28 @@
           "tier": 0
         },
         {
+          "url": "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227002/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "延边卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.139/PLTV/4/224/3221227002/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "延边卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.02,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001307/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
           "src": "老刘备",
           "raw_name": "延边卫视",
@@ -12946,6 +14453,28 @@
       "name": "厦门卫视",
       "group": "卫视",
       "lines": [
+        {
+          "url": "http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "厦门卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.1,
+          "code": 200,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.159/ott.js.chinamobile.com/PLTV/3/224/3221226996/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "厦门卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
         {
           "url": "http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001306/index.m3u8?virtualDomain=yinhe.live_hls.zte.com",
           "src": "老刘备",
@@ -13083,6 +14612,17 @@
       "group": "地方",
       "lines": [
         {
+          "url": "http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "纪实人文",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://[2409:8087:2001:20:2800:0:df6e:eb12]/wh7f454c46tw1293235676_155310184/ott.mobaibox.com/PLTV/3/224/3221227635/index.m3u8?icpid=3&RTS=1669704189&from=40&popid=40&hms_devid=2112&prioritypopid=40&vqe=3",
           "src": "老刘备",
           "raw_name": "纪实人文",
@@ -13099,6 +14639,17 @@
       "name": "纯享4K",
       "group": "4K8K",
       "lines": [
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225786/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "纯享4K",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
         {
           "url": "http://[2409:8087:2001:20:2800:0:df6e:eb11]/ott.mobaibox.com/PLTV/3/224/3221228242/index.m3u8",
           "src": "老刘备",
@@ -13156,7 +14707,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/fengyunyinyue?streamid=1b41fb9153cba3ee19bd5d1b323da27e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/fengyunyinyue?streamid=be37d16b874e7ba11dd383d7ecd75752&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "风云音乐",
           "raw_group": "音乐频道",
@@ -13167,7 +14718,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/fengyunyinyue?streamid=be37d16b874e7ba11dd383d7ecd75752&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/fengyunyinyue?streamid=1b41fb9153cba3ee19bd5d1b323da27e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "风云音乐",
           "raw_group": "音乐频道",
@@ -13200,6 +14751,17 @@
       "name": "女性时尚",
       "group": "地方",
       "lines": [
+        {
+          "url": "http://223.110.245.169/PLTV/4/224/3221227026/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "女性时尚",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
         {
           "url": "http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226969/index.m3u8",
           "src": "老刘备",
@@ -13257,7 +14819,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/bingqikeji?streamid=6fc55a0966bdad1e1cdf39a4d37dd776&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/bingqikeji?streamid=530cb4e58bbc48b7fc26f5e0a2e47966&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "兵器科技",
           "raw_group": "央视频道",
@@ -13268,7 +14830,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/bingqikeji?streamid=530cb4e58bbc48b7fc26f5e0a2e47966&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/bingqikeji?streamid=6fc55a0966bdad1e1cdf39a4d37dd776&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "兵器科技",
           "raw_group": "央视频道",
@@ -13894,6 +15456,17 @@
       "group": "地方",
       "lines": [
         {
+          "url": "http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "金鹰卡通",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001460/index.m3u8",
           "src": "老刘备",
           "raw_name": "金鹰卡通",
@@ -13910,6 +15483,17 @@
       "name": "湖南经视",
       "group": "地方",
       "lines": [
+        {
+          "url": "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "湖南经视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.14,
+          "code": 200,
+          "tier": 1
+        },
         {
           "url": "http://175.0.51.26:8899/tsfile/live/1042_1.m3u8?key=txiptv&playlive=1&authid=0",
           "src": "老刘备",
@@ -15685,6 +17269,17 @@
           "latency": 99,
           "code": 0,
           "tier": 1
+        },
+        {
+          "url": "http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "CCTV4K",
+          "raw_group": "央视频道",
+          "probed": false,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 2
         }
       ]
     },
@@ -18605,6 +20200,17 @@
       "group": "其他",
       "lines": [
         {
+          "url": "http://202.69.67.66:443/webcast/bshdlive-mobile/playlist.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "耀才财经",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.02,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8",
           "src": "akira精选",
           "raw_name": "耀才财经",
@@ -18879,57 +20485,6 @@
           "latency": 0.6,
           "code": 0,
           "tier": 1
-        }
-      ]
-    },
-    "洛阳新闻综合": {
-      "name": "洛阳新闻综合",
-      "group": "地方",
-      "lines": [
-        {
-          "url": "https://live.lytv.com.cn/live/LYTV1.m3u8",
-          "src": "akira精选",
-          "raw_name": "洛阳新闻综合",
-          "raw_group": "河南",
-          "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
-          "tier": 2
-        }
-      ]
-    },
-    "洛阳科教": {
-      "name": "洛阳科教",
-      "group": "地方",
-      "lines": [
-        {
-          "url": "https://live.lytv.com.cn/live/LYTV2.m3u8",
-          "src": "akira精选",
-          "raw_name": "洛阳科教",
-          "raw_group": "河南",
-          "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
-          "tier": 2
-        }
-      ]
-    },
-    "洛阳文旅": {
-      "name": "洛阳文旅",
-      "group": "其他",
-      "lines": [
-        {
-          "url": "https://live.lytv.com.cn/live/LYTV3.m3u8",
-          "src": "akira精选",
-          "raw_name": "洛阳文旅",
-          "raw_group": "河南",
-          "probed": true,
-          "ok": false,
-          "latency": 8.0,
-          "code": 0,
-          "tier": 2
         }
       ]
     },
@@ -19355,6 +20910,23 @@
           "latency": 0.2,
           "code": 200,
           "tier": 0
+        }
+      ]
+    },
+    "TERRAMATERWILD": {
+      "name": "Terra Mater WILD",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://amg01775-amg01775c1-amgplt0343.playout.now3.amagi.tv/playlist/amg01775-amg01775c1-amgplt0343/playlist.m3u8",
+          "src": "akira海外",
+          "raw_name": "Terra Mater WILD",
+          "raw_group": "文旅",
+          "probed": false,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 2
         }
       ]
     },
@@ -20638,7 +22210,7 @@
       "group": "央视",
       "lines": [
         {
-          "url": "https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/diyijuchang?streamid=e9b0fb1ca135a4aeae12944494883794&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "CCTV第一剧场",
           "raw_group": "央视频道",
@@ -20649,7 +22221,7 @@
           "tier": 1
         },
         {
-          "url": "https://live.264788.xyz/channel/diyijuchang?streamid=e9b0fb1ca135a4aeae12944494883794&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "url": "https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "CCTV第一剧场",
           "raw_group": "央视频道",
@@ -20890,23 +22462,6 @@
           "url": "https://live.metshop.top/huya/23865161",
           "src": "vbsky备用",
           "raw_name": "大时代",
-          "raw_group": "电影频道",
-          "probed": false,
-          "ok": false,
-          "latency": 99,
-          "code": 0,
-          "tier": 1
-        }
-      ]
-    },
-    "天龙八部": {
-      "name": "天龙八部",
-      "group": "其他",
-      "lines": [
-        {
-          "url": "https://live.metshop.top/yy/1351814644",
-          "src": "vbsky备用",
-          "raw_name": "天龙八部",
           "raw_group": "电影频道",
           "probed": false,
           "ok": false,
@@ -21663,23 +23218,6 @@
         }
       ]
     },
-    "神雕侠侣": {
-      "name": "神雕侠侣",
-      "group": "其他",
-      "lines": [
-        {
-          "url": "http://live.metshop.top/yy/1351762426",
-          "src": "vbsky备用",
-          "raw_name": "神雕侠侣",
-          "raw_group": "电影频道",
-          "probed": false,
-          "ok": false,
-          "latency": 99,
-          "code": 0,
-          "tier": 1
-        }
-      ]
-    },
     "罪犯电影": {
       "name": "罪犯电影",
       "group": "其他",
@@ -22287,6 +23825,17 @@
           "latency": 1.81,
           "code": 200,
           "tier": 0
+        },
+        {
+          "url": "http://220.180.110.101:8083/videos/live/39/13/o4ncrHkSp7q09/o4ncrHkSp7q09.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "亳州农村",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
         }
       ]
     },
@@ -22416,6 +23965,17 @@
           "latency": 0.69,
           "code": 200,
           "tier": 0
+        },
+        {
+          "url": "https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "兴隆综合",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.69,
+          "code": 200,
+          "tier": 0
         }
       ]
     },
@@ -22484,6 +24044,17 @@
           "latency": 0.82,
           "code": 200,
           "tier": 0
+        },
+        {
+          "url": "http://223.110.245.155/ott.js.chinamobile.com/PLTV/3/224/3221227194/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "南京教科",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
         }
       ]
     },
@@ -22758,6 +24329,23 @@
         }
       ]
     },
+    "安徽导视": {
+      "name": "安徽导视",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "安徽导视",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.12,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
     "定襄综合": {
       "name": "定襄综合",
       "group": "其他",
@@ -22980,6 +24568,17 @@
           "latency": 1.57,
           "code": 200,
           "tier": 0
+        },
+        {
+          "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "广州综合",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.29,
+          "code": 200,
+          "tier": 1
         }
       ]
     },
@@ -23211,17 +24810,6 @@
           "latency": 1.9,
           "code": 200,
           "tier": 0
-        },
-        {
-          "url": "http://stream8.jlntv.cn/dhtv/playlist.m3u8?zjild",
-          "src": "vbsky备用",
-          "raw_name": "敦化一套",
-          "raw_group": "纪录频道",
-          "probed": true,
-          "ok": true,
-          "latency": 2.29,
-          "code": 200,
-          "tier": 1
         }
       ]
     },
@@ -23399,6 +24987,17 @@
       "group": "地方",
       "lines": [
         {
+          "url": "http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]",
+          "src": "vbsky备用",
+          "raw_name": "旺苍新闻综合",
+          "raw_group": "地方频道",
+          "probed": false,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8",
           "src": "vbsky备用",
           "raw_name": "旺苍新闻综合",
@@ -23490,6 +25089,34 @@
         }
       ]
     },
+    "松潘新闻综合": {
+      "name": "松潘新闻综合",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://live.spccmc.com:90/live/spxwzh.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "松潘新闻综合",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd",
+          "src": "vbsky备用",
+          "raw_name": "松潘新闻综合",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
     "松阳综合": {
       "name": "松阳综合",
       "group": "其他",
@@ -23530,6 +25157,23 @@
           "probed": true,
           "ok": true,
           "latency": 1.31,
+          "code": 200,
+          "tier": 0
+        }
+      ]
+    },
+    "武进生活": {
+      "name": "武进生活",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://live.wjyanghu.com/live/CH2.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "武进生活",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.32,
           "code": 200,
           "tier": 0
         }
@@ -23698,7 +25342,7 @@
           "tier": 2
         },
         {
-          "url": "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8",
+          "url": "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8?zsicd",
           "src": "vbsky备用",
           "raw_name": "泸县新闻综合",
           "raw_group": "地方频道",
@@ -23709,7 +25353,7 @@
           "tier": 2
         },
         {
-          "url": "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8?zsicd",
+          "url": "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8",
           "src": "vbsky备用",
           "raw_name": "泸县新闻综合",
           "raw_group": "地方频道",
@@ -23749,6 +25393,23 @@
         }
       ]
     },
+    "津南一套": {
+      "name": "津南一套",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd",
+          "src": "vbsky备用",
+          "raw_name": "津南一套",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 3.19,
+          "code": 200,
+          "tier": 0
+        }
+      ]
+    },
     "浙江休闲台": {
       "name": "浙江休闲台",
       "group": "其他",
@@ -23778,6 +25439,17 @@
           "probed": true,
           "ok": true,
           "latency": 0.48,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江教科",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.73,
           "code": 200,
           "tier": 0
         }
@@ -23866,6 +25538,17 @@
           "tier": 0
         },
         {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江民生",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.58,
+          "code": 200,
+          "tier": 0
+        },
+        {
           "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?",
           "src": "vbsky备用",
           "raw_name": "浙江民生",
@@ -23931,6 +25614,17 @@
           "latency": 0.6,
           "code": 200,
           "tier": 0
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江经济",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.61,
+          "code": 200,
+          "tier": 0
         }
       ]
     },
@@ -23991,6 +25685,17 @@
           "probed": true,
           "ok": true,
           "latency": 0.65,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江钱江",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.76,
           "code": 200,
           "tier": 0
         },
@@ -24295,6 +26000,17 @@
           "tier": 1
         },
         {
+          "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=fc58882de71ce4575b66002f2475226b&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
+          "src": "vbsky备用",
+          "raw_name": "福建旅游",
+          "raw_group": "地方频道",
+          "probed": false,
+          "ok": false,
+          "latency": 99,
+          "code": 0,
+          "tier": 1
+        },
+        {
           "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "福建旅游",
@@ -24307,17 +26023,6 @@
         },
         {
           "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=599c11c8b284751261b165f4d5765b36&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
-          "src": "vbsky备用",
-          "raw_name": "福建旅游",
-          "raw_group": "地方频道",
-          "probed": false,
-          "ok": false,
-          "latency": 99,
-          "code": 0,
-          "tier": 1
-        },
-        {
-          "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=fc58882de71ce4575b66002f2475226b&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk",
           "src": "vbsky备用",
           "raw_name": "福建旅游",
           "raw_group": "地方频道",
@@ -24439,6 +26144,23 @@
           "latency": 8.0,
           "code": 0,
           "tier": 1
+        }
+      ]
+    },
+    "荆门新闻综合": {
+      "name": "荆门新闻综合",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "荆门新闻综合",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.04,
+          "code": 200,
+          "tier": 0
         }
       ]
     },
@@ -24944,6 +26666,23 @@
         }
       ]
     },
+    "青川综合": {
+      "name": "青川综合",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8",
+          "src": "vbsky备用",
+          "raw_name": "青川综合",
+          "raw_group": "地方频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.1,
+          "code": 200,
+          "tier": 0
+        }
+      ]
+    },
     "青田电视台": {
       "name": "青田电视台",
       "group": "其他",
@@ -25071,6 +26810,17 @@
           "src": "vbsky备用",
           "raw_name": "之江纪录",
           "raw_group": "纪录频道",
+          "probed": true,
+          "ok": true,
+          "latency": 0.59,
+          "code": 200,
+          "tier": 0
+        },
+        {
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "之江纪录",
+          "raw_group": "其他",
           "probed": true,
           "ok": true,
           "latency": 0.59,
@@ -25719,14 +27469,14 @@
         }
       ]
     },
-    "2026-12-2012:08:39": {
-      "name": "2026-12-20 12:08:39",
+    "2026-12-1812:11:20": {
+      "name": "2026-12-18 12:11:20",
       "group": "其他",
       "lines": [
         {
           "url": "https://vd2.bdstatic.com/mda-sctj0f6r4u1bpebc/1080p/cae_h264/1774706523506678171/mda-sctj0f6r4u1bpebc.mp4",
           "src": "vbsky备用",
-          "raw_name": "2026-12-20 12:08:39",
+          "raw_name": "2026-12-18 12:11:20",
           "raw_group": "更新时间",
           "probed": false,
           "ok": false,
@@ -25749,6 +27499,2307 @@
           "ok": false,
           "latency": 99,
           "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "ANDOTV": {
+      "name": "Ando TV",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://play.kankanlive.com/live/1711956137852982.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Ando TV",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.04,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "ANSHUNCOMPREHENSIVENEWSCHANNEL": {
+      "name": "Anshun Comprehensive News Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://hplayer1.juyun.tv/camera/154379194.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Anshun Comprehensive News Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.12,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "BREADTV面包台": {
+      "name": "Bread TV面包台",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://video.bread-tv.com:8091/hls-live24/online/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Bread TV面包台",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.18,
+          "code": 404,
+          "tier": 1
+        }
+      ]
+    },
+    "BRTVKAKUCHILDRENSCHANNEL": {
+      "name": "BRTV Kaku Childrens Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "BRTV Kaku Childrens Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "中国教育2": {
+      "name": "中国教育2",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV",
+          "src": "iptvorg备用",
+          "raw_name": "中国教育2",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "CGTN西班牙语": {
+      "name": "CGTN西班牙语",
+      "group": "国际频道",
+      "lines": [
+        {
+          "url": "http://45.186.106.147:8880/play/a06f/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CGTN西班牙语",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.57,
+          "code": 200,
+          "tier": 1
+        },
+        {
+          "url": "http://45.165.82.19/test/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CGTN西班牙语",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.77,
+          "code": 403,
+          "tier": 1
+        }
+      ]
+    },
+    "CHAOZHOUPUBLICCHANNEL": {
+      "name": "Chaozhou Public Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://113.64.146.48:1688/hls/4/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Chaozhou Public Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.07,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "CHIFENGCOMPREHENSIVENEWSCHANEL": {
+      "name": "Chifeng Comprehensive News Chanel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Chifeng Comprehensive News Chanel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.2,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "CNDFILMMIDDLESCHOOLCHANNEL": {
+      "name": "CND Film Middle School Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://live-play.zxstv.com.cn/zhongxuesheng/zhongxuesheng.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "CND Film Middle School Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.12,
+          "code": 200,
+          "tier": 1
+        },
+        {
+          "url": "http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=",
+          "src": "iptvorg备用",
+          "raw_name": "CND Film Middle School Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.07,
+          "code": 403,
+          "tier": 1
+        }
+      ]
+    },
+    "DONGGUANCOMPREHENSIVENEWSCHANNEL": {
+      "name": "Dongguan Comprehensive News Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Dongguan Comprehensive News Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 2.09,
+          "code": 200,
+          "tier": 0
+        }
+      ]
+    },
+    "FOSHANNEWSTV": {
+      "name": "Foshan News TV",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://dslive.grtn.cn/fszh/sd/live.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Foshan News TV",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.14,
+          "code": 502,
+          "tier": 1
+        }
+      ]
+    },
+    "GOLDENEAGLECARTOON": {
+      "name": "Golden Eagle Cartoon",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://1.24.190.98:10080/hls/51/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Golden Eagle Cartoon",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "HARBINCOMPREHENSIVENEWSCHANNEL": {
+      "name": "Harbin Comprehensive News Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594",
+          "src": "iptvorg备用",
+          "raw_name": "Harbin Comprehensive News Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "HARBINMOVIECHANNEL": {
+      "name": "Harbin Movie Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://stream.hrbtv.net/yspd/playlist.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Harbin Movie Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "JIANGSUPUBLIC&NEWSCHANNEL": {
+      "name": "Jiangsu Public & News Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Jiangsu Public & News Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.22,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "JIANGXICHILDREN'SCHANNEL": {
+      "name": "Jiangxi Children's Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv6.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Jiangxi Children's Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.13,
+          "code": 403,
+          "tier": 1
+        }
+      ]
+    },
+    "JIANGXICITYCHANNEL": {
+      "name": "Jiangxi City Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv2.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Jiangxi City Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.12,
+          "code": 403,
+          "tier": 1
+        }
+      ]
+    },
+    "JIANGXIECONOMY&LIFECHANNEL": {
+      "name": "Jiangxi Economy & Life Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv3.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Jiangxi Economy & Life Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.13,
+          "code": 403,
+          "tier": 1
+        }
+      ]
+    },
+    "JIANGXIMOVIECHANNEL": {
+      "name": "Jiangxi Movie Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv4.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Jiangxi Movie Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.12,
+          "code": 403,
+          "tier": 1
+        }
+      ]
+    },
+    "JIANGXIPUBLIC&AGRICULTURECHANNEL": {
+      "name": "Jiangxi Public & Agriculture Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_jxtv5.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Jiangxi Public & Agriculture Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.12,
+          "code": 403,
+          "tier": 1
+        }
+      ]
+    },
+    "JILINCITYCHANNEL": {
+      "name": "Jilin City Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Jilin City Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.15,
+          "code": 567,
+          "tier": 1
+        }
+      ]
+    },
+    "JILINLIFESTYLECHANNEL": {
+      "name": "Jilin Lifestyle Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Jilin Lifestyle Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.15,
+          "code": 567,
+          "tier": 1
+        }
+      ]
+    },
+    "JILINMOVIECHANNEL": {
+      "name": "Jilin Movie Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Jilin Movie Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.19,
+          "code": 567,
+          "tier": 1
+        }
+      ]
+    },
+    "JILINRURALCHANNEL": {
+      "name": "Jilin Rural Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Jilin Rural Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.15,
+          "code": 567,
+          "tier": 1
+        }
+      ]
+    },
+    "JINGMENCOMPREHENSIVENEWSCHANNEL": {
+      "name": "Jingmen Comprehensive News Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036",
+          "src": "iptvorg备用",
+          "raw_name": "Jingmen Comprehensive News Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.1,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "KANGBATV": {
+      "name": "Kangba TV",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://110.185.237.164:8888/hls/30/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Kangba TV",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.07,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "LANZHOUCOMPREHENSIVENEWSCHANNEL": {
+      "name": "Lanzhou Comprehensive News Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Lanzhou Comprehensive News Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.21,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "LANZHOUCULTURE&TOURISMCHANNEL": {
+      "name": "Lanzhou Culture & Tourism Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Lanzhou Culture & Tourism Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.19,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "NANCHANGNEWS&GENERALISTCHANNEL": {
+      "name": "Nanchang News & Generalist Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://play-live-hls.jxtvcn.com.cn/live-city/tv_nanchang.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Nanchang News & Generalist Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.13,
+          "code": 403,
+          "tier": 1
+        }
+      ]
+    },
+    "NEIMONGGOLTV2MONGOLIANCULTURECHANNEL": {
+      "name": "Nei Monggol TV 2 Mongolian Culture Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://1.24.190.98:10080/hls/40/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Nei Monggol TV 2 Mongolian Culture Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "QTV-1": {
+      "name": "QTV-1",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv1at/manifest.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "QTV-1",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.06,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "QTV-2": {
+      "name": "QTV-2",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv2at/manifest.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "QTV-2",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.05,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "QTV-3": {
+      "name": "QTV-3",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv3at/manifest.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "QTV-3",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.07,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "QTV-4": {
+      "name": "QTV-4",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv4at/manifest.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "QTV-4",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.05,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "QTV-5": {
+      "name": "QTV-5",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv5at/manifest.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "QTV-5",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.08,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "QTV-6": {
+      "name": "QTV-6",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://video10.qtv.com.cn/drm/qtv6at/manifest.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "QTV-6",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.06,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "SHENZHENSATELLITETV": {
+      "name": "Shenzhen Satellite TV",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Shenzhen Satellite TV",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.08,
+          "code": 403,
+          "tier": 1
+        }
+      ]
+    },
+    "SIPINGTV": {
+      "name": "Siping TV",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598",
+          "src": "iptvorg备用",
+          "raw_name": "Siping TV",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.15,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "TONGHUATV": {
+      "name": "Tonghua TV",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://139.211.217.79:9004/hls/75/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Tonghua TV",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.1,
+          "code": 200,
+          "tier": 1
+        },
+        {
+          "url": "http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Tonghua TV",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.07,
+          "code": 567,
+          "tier": 1
+        },
+        {
+          "url": "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Tonghua TV",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.14,
+          "code": 567,
+          "tier": 1
+        }
+      ]
+    },
+    "XINJIANGTV1": {
+      "name": "Xinjiang TV 1",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://klmysjtzb.rcsxzx.com/hls/klmy2.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Xinjiang TV 1",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.03,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "XINJIANGTV2": {
+      "name": "Xinjiang TV 2",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://110.153.180.106:55555/out_3/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Xinjiang TV 2",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "XINJIANGTV3": {
+      "name": "Xinjiang TV 3",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Xinjiang TV 3",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.14,
+          "code": 200,
+          "tier": 1
+        },
+        {
+          "url": "https://st-video.xjmty.com/fs/livedit/e55abfa37af26e19/8ce9971c2177b3dd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Xinjiang TV 3",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.09,
+          "code": 403,
+          "tier": 1
+        },
+        {
+          "url": "http://110.153.180.106:55555/out_2/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Xinjiang TV 3",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "XIZANGTVCHINESE": {
+      "name": "Xizang TV Chinese",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://pili-live-hls-zdzz-tv.zzxwcm.cn/zdzz-tv/nqzh.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Xizang TV Chinese",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.22,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "XIZANGTVTIBETAN": {
+      "name": "Xizang TV Tibetan",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Xizang TV Tibetan",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.2,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "YICHANGSANXIAGENERALCHANNEL": {
+      "name": "Yichang Sanxia General Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Yichang Sanxia General Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.13,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "YICHANGSANXIATRAVEL&LIFECHANNEL": {
+      "name": "Yichang Sanxia Travel & Life Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Yichang Sanxia Travel & Life Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.15,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "交城电视台": {
+      "name": "交城電視台",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://sxjc.chinashadt.com:2036/live/stream:jctv.stream/playlist.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "交城電視台",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "京视剧场": {
+      "name": "京视剧场",
+      "group": "影视轮播",
+      "lines": [
+        {
+          "url": "http://223.110.245.143/ott.js.chinamobile.com/PLTV/3/224/3221227040/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "京视剧场",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "亳州新聞频道": {
+      "name": "亳州新聞頻道",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://220.180.110.101:8083/videos/live/33/59/NC7XQdEveyncq/NC7XQdEveyncq.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "亳州新聞頻道",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.02,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "优漫卡通": {
+      "name": "优漫卡通",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://183.207.249.15/PLTV/4/224/3221225933/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "优漫卡通",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.243.171/PLTV/3/224/3221226982/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "优漫卡通",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "内蒙古": {
+      "name": "内蒙古",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221225836/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "内蒙古",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "动作电影": {
+      "name": "动作电影",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "动作电影",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "北京紀實": {
+      "name": "北京紀實",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225675/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "北京紀實",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://39.134.115.163:8080/PLTV/88888910/224/3221225676/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "北京紀實",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "华亭电视台": {
+      "name": "华亭电视台",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://117.156.28.119/270000001111/1110000148/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "华亭电视台",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "发现之旅": {
+      "name": "发现之旅",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://125.210.152.18:9090/live/FXZL_750.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "发现之旅",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.02,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "吉州新聞综合": {
+      "name": "吉州新聞綜合",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://218.204.153.158/10.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "吉州新聞綜合",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "和政电视台": {
+      "name": "和政电视台",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://117.156.28.119/270000001111/1110000149/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "和政电视台",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "嘉佳卡通": {
+      "name": "嘉佳卡通",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://223.110.245.139/PLTV/4/224/3221227009/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "嘉佳卡通",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.02,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "大爱海外": {
+      "name": "大爱海外",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://pulltv3.wanfudaluye.com/live/tv3.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "大爱海外",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.14,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "安徽Ⅰ郎溪综合台": {
+      "name": "安徽 Ⅰ 郎溪综合台",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://117.70.93.210:1935/live/xinwen/playlist.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "安徽 Ⅰ 郎溪综合台",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "安徽Ⅰ铜陵公共": {
+      "name": "安徽 Ⅰ 铜陵公共",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://dstpush1.retalltech.com/app/stream2.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "安徽 Ⅰ 铜陵公共",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.06,
+          "code": 502,
+          "tier": 1
+        }
+      ]
+    },
+    "安徽Ⅰ铜陵综合": {
+      "name": "安徽 Ⅰ 铜陵综合",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://dstpush1.retalltech.com/app/stream1.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "安徽 Ⅰ 铜陵综合",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.04,
+          "code": 502,
+          "tier": 1
+        }
+      ]
+    },
+    "家庭影院": {
+      "name": "家庭影院",
+      "group": "影视轮播",
+      "lines": [
+        {
+          "url": "http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "家庭影院",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "家庭理财": {
+      "name": "家庭理财",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://223.110.245.139/PLTV/4/224/3221227011/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "家庭理财",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "宿迁公共": {
+      "name": "宿迁公共",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://223.110.245.153/ott.js.chinamobile.com/PLTV/3/224/3221226939/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "宿迁公共",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "岷县电视台": {
+      "name": "岷县电视台",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://117.156.28.119/270000001111/1110000130/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "岷县电视台",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "弈坛春秋": {
+      "name": "弈坛春秋",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://223.110.245.139/PLTV/4/224/3221227031/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "弈坛春秋",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "徐州-1": {
+      "name": "徐州-1",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://183.207.249.15/PLTV/3/224/3221225945/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "徐州-1",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "徐州-3": {
+      "name": "徐州-3",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://183.207.249.7/PLTV/3/224/3221225949/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "徐州-3",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225949/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "徐州-3",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "徐州-4": {
+      "name": "徐州-4",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://183.207.249.15/PLTV/3/224/3221225951/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "徐州-4",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "徐州公共频道": {
+      "name": "徐州公共頻道",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://183.207.248.11/PLTV/3/224/3221225951/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "徐州公共頻道",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.05,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "徐州新聞综合": {
+      "name": "徐州新聞綜合",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://223.110.245.165/ott.js.chinamobile.com/PLTV/3/224/3221225945/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "徐州新聞綜合",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.02,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "徐州经濟生活": {
+      "name": "徐州經濟生活",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221225947/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "徐州經濟生活",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "徐州贾汪旅游": {
+      "name": "徐州贾汪旅游",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://223.110.245.147/ott.js.chinamobile.com/PLTV/3/224/3221227389/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "徐州贾汪旅游",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "抚州公共": {
+      "name": "抚州公共",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://111.75.179.195:30767/video/live_vide2.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "抚州公共",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "敦煌电视台": {
+      "name": "敦煌电视台",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://117.156.28.119/270000001111/1110000028/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "敦煌电视台",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "智慧教育": {
+      "name": "智慧教育",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://111.63.117.13:6060/030000001000/G_CETV-4/G_CETV-4.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "智慧教育",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "江津新闻综合": {
+      "name": "江津新闻综合",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://222.179.155.21:1935/ch1.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江津新闻综合",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.05,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "江津经济生活": {
+      "name": "江津经济生活",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://222.179.155.21:1935/ch0.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江津经济生活",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.05,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "江苏体育": {
+      "name": "江苏体育",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://183.207.249.12/PLTV/4/224/3221225935/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江苏体育",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.157/ott.js.chinamobile.com/PLTV/3/224/3221225935/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江苏体育",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "江苏城市": {
+      "name": "江苏城市",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://223.110.245.143/ott.js.chinamobile.com/PLTV/3/224/3221225929/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江苏城市",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "江苏影视": {
+      "name": "江苏影视",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://223.110.243.134/PLTV/4/224/3221225937/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江苏影视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "江苏教育": {
+      "name": "江苏教育",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://223.110.245.151/ott.js.chinamobile.com/PLTV/3/224/3221225923/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "江苏教育",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "河源综合": {
+      "name": "河源综合",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "https://tmpstream.hyrtv.cn/xwzh/sd/live.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "河源综合",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "浙江Ⅰ绍兴影视": {
+      "name": "浙江 Ⅰ 绍兴影视",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://live.shaoxing.com.cn/video/s10001-sxtv3/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江 Ⅰ 绍兴影视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.06,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "浙江Ⅰ绍兴综合": {
+      "name": "浙江 Ⅰ 绍兴综合",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://live.shaoxing.com.cn/video/s10001-sxtv1/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "浙江 Ⅰ 绍兴综合",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.06,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "海西州综合": {
+      "name": "海西州综合",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://stream.haixitv.cn/1/sd/live.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "海西州综合",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "涡阳新闻综合": {
+      "name": "涡阳新闻综合",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://220.180.110.101:8083/videos/live/36/57/hwEHU4UVQ1Iv5/hwEHU4UVQ1Iv5.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "涡阳新闻综合",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.02,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "湘潭公共": {
+      "name": "湘潭公共",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://live.hnxttv.com:9601/live/dspd/800K/tzwj_video.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "湘潭公共",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.14,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "湘潭新闻综合": {
+      "name": "湘潭新闻综合",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "湘潭新闻综合",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.13,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "滁州市广播电视台公共频道": {
+      "name": "滁州市广播电视台 公共频道",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://live.cztv.cc:85/live/ggpd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "滁州市广播电视台 公共频道",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "滁州市广播电视台新闻综合频道": {
+      "name": "滁州市广播电视台 新闻综合频道",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://live.cztv.cc:85/live/xwpd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "滁州市广播电视台 新闻综合频道",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "滁州市广播电视台科教频道": {
+      "name": "滁州市广播电视台 科教频道",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://live.cztv.cc:85/live/sjpd.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "滁州市广播电视台 科教频道",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "滨海新闻": {
+      "name": "滨海新闻",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://60.30.52.41/live/bhtv1/playlist.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "滨海新闻",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "滨海都市": {
+      "name": "滨海都市",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://60.30.52.41/live/bhtv2/playlist.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "滨海都市",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "灵台新闻综合": {
+      "name": "灵台新闻综合",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://117.156.28.119/270000001111/1110000145/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "灵台新闻综合",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "炫动卡通": {
+      "name": "炫动卡通",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://223.110.245.139/PLTV/4/224/3221226388/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "炫动卡通",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.02,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "生活": {
+      "name": "生活",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://223.110.245.153/ott.js.chinamobile.com/PLTV/3/224/3221227311/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "生活",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "百事通体育5": {
+      "name": "百事通体育5",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://112.25.48.68/live/program/live/hdnba5/4000000/mnf.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "百事通体育5",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "福州广播电视台新闻综合频道(FZTV-1)": {
+      "name": "福州广播电视台新闻综合频道 (FZTV-1)",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "福州广播电视台新闻综合频道 (FZTV-1)",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 1.29,
+          "code": 200,
+          "tier": 0
+        }
+      ]
+    },
+    "福州广播电视台都市生活频道(FZTV-3)": {
+      "name": "福州广播电视台都市生活频道 (FZTV-3)",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "福州广播电视台都市生活频道 (FZTV-3)",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 3.57,
+          "code": 200,
+          "tier": 0
+        }
+      ]
+    },
+    "福州电视台少儿频道(FZTV-少儿)": {
+      "name": "福州电视台少儿频道 (FZTV-少儿)",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "福州电视台少儿频道 (FZTV-少儿)",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 1.47,
+          "code": 200,
+          "tier": 0
+        }
+      ]
+    },
+    "萬州三峽移民": {
+      "name": "萬州三峽移民",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://wanzhoulive.cbg.cn:8017/c2F0hmi/1000/live.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "萬州三峽移民",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.04,
+          "code": 400,
+          "tier": 1
+        },
+        {
+          "url": "http://123.146.162.24:8017/c2F0hmi/1000/live.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "萬州三峽移民",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "萬州影视文艺": {
+      "name": "萬州影視文藝",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://wanzhoulive.cbg.cn:8017/d4ceB1a/1000/live.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "萬州影視文藝",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.05,
+          "code": 400,
+          "tier": 1
+        }
+      ]
+    },
+    "萬州科教频道": {
+      "name": "萬州科教頻道",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://wanzhoulive.cbg.cn:8017/Cz7WPb8/800/live.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "萬州科教頻道",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.04,
+          "code": 400,
+          "tier": 1
+        },
+        {
+          "url": "http://123.146.162.24:8017/Cz7WPb8/800/live.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "萬州科教頻道",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.07,
+          "code": 404,
+          "tier": 1
+        }
+      ]
+    },
+    "萬州综合频道": {
+      "name": "萬州綜合頻道",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://wanzhoulive.cbg.cn:8017/iTXwrGs/800/live.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "萬州綜合頻道",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.04,
+          "code": 400,
+          "tier": 1
+        },
+        {
+          "url": "http://123.146.162.24:8017/iTXwrGs/800/live.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "萬州綜合頻道",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.06,
+          "code": 404,
+          "tier": 1
+        }
+      ]
+    },
+    "积石山电视台": {
+      "name": "积石山电视台",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://117.156.28.119/270000001111/1110000152/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "积石山电视台",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "篮球资讯": {
+      "name": "篮球资讯",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://223.110.245.139/PLTV/4/224/3221227023/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "篮球资讯",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "娄底综合": {
+      "name": "娄底综合",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://119.39.242.52:1935/live/zonghe/playlist.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "娄底综合",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "继续教育": {
+      "name": "继续教育",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://111.63.117.13:6060/030000001000/G_CETV-2/G_CETV-2.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "继续教育",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "置业": {
+      "name": "置业",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227037/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "置业",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "肃州电视台": {
+      "name": "肃州电视台",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://117.156.28.119/270000001111/1110000123/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "肃州电视台",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.02,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "莒縣圖文频道": {
+      "name": "莒縣圖文頻道",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://61.162.225.122:8181/live/test3.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "莒縣圖文頻道",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "莒縣电视一套": {
+      "name": "莒縣電視一套",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://61.162.225.122:8181/live/test1.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "莒縣電視一套",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "萍鄉教育频道": {
+      "name": "萍鄉教育頻道",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://www.pxitv.com:8099/hls-live/livepkgr/_definst_/pxitvevent/pxtv2stream.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "萍鄉教育頻道",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "邗江资讯": {
+      "name": "邗江资讯",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://223.110.245.139/PLTV/4/224/3221227154/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "邗江资讯",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "酒泉新闻综合": {
+      "name": "酒泉新闻综合",
+      "group": "地方",
+      "lines": [
+        {
+          "url": "http://117.156.28.119/270000001111/1110000001/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "酒泉新闻综合",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "静宁综合": {
+      "name": "静宁综合",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://117.156.28.119/270000001111/1110000147/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "静宁综合",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "高台电视台": {
+      "name": "高台电视台",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://117.156.28.119/270000001111/1110000146/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "高台电视台",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "高清电影": {
+      "name": "高清电影",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://39.134.19.76/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226463/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "高清电影",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.01,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "黑龙卫视": {
+      "name": "黑龙卫视",
+      "group": "卫视",
+      "lines": [
+        {
+          "url": "http://125.210.152.18:9090/live/HLJWSHD_H265.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "黑龙卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.243.169/PLTV/3/224/3221227252/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "黑龙卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.139/PLTV/4/224/3221227492/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "黑龙卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        },
+        {
+          "url": "http://223.110.245.170/PLTV/3/224/3221227252/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "黑龙卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "黑龙江": {
+      "name": "黑龙江",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "黑龙江",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 8.0,
+          "code": 0,
+          "tier": 1
+        }
+      ]
+    },
+    "FUJIANCHILDREN'SCHANNEL": {
+      "name": "Fujian Children's Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Fujian Children's Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.08,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "福建海峡卫视": {
+      "name": "福建海峡卫视",
+      "group": "卫视",
+      "lines": [
+        {
+          "url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "福建海峡卫视",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": true,
+          "latency": 0.08,
+          "code": 200,
+          "tier": 1
+        }
+      ]
+    },
+    "HUNANENTERTAINMENTCHANNEL": {
+      "name": "Hunan Entertainment Channel",
+      "group": "其他",
+      "lines": [
+        {
+          "url": "http://192.151.150.154/live/hnyl.m3u8",
+          "src": "iptvorg备用",
+          "raw_name": "Hunan Entertainment Channel",
+          "raw_group": "其他",
+          "probed": true,
+          "ok": false,
+          "latency": 0.68,
+          "code": 404,
           "tier": 1
         }
       ]

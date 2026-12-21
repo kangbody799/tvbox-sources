@@ -34,6 +34,8 @@ SOURCE_FILES = [
     ('ntv央视', 'ntv.m3u'),
     # vbskycn/iptv 上游备用(IPv4 静态聚合, 每日更新无签发; 仅纳入可探测的 .m3u8 线路)
     ('vbsky备用', 'vbsky_iptv4.txt'),
+    # iptv-org/iptv 上游备用(国际项目, 静态聚合; 已静态过滤地区锁/非全天/海外CDN, 频道名中文化)
+    ('iptvorg备用', 'iptvorg_cn.m3u'),
 ]
 # 注意：短效/每日变动源（央视频 ysp、聚盒聚合、webview 插件）已移到 raw/live_unstable/，
 # 由 update_unstable_live.sh 按需刷新，不参与每日稳定源探测。

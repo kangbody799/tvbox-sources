@@ -178,11 +178,30 @@ def main():
     rp = os.path.join(ROOT, 'README.md')
     if os.path.exists(rp):
         txt = open(rp, encoding='utf-8').read()
+        # 读取直播统计(若存在), 让状态块同时反映点播+直播最新情况
+        live_line = '> 直播数据暂无（请先运行 update_live.sh）'
+        ch_path = os.path.join(DATA, 'iptv_own_channels.json')
+        probe_path = os.path.join(DATA, 'live_channel_probe.json')
+        try:
+            ch = json.load(open(ch_path, encoding='utf-8'))
+            pr = json.load(open(probe_path, encoding='utf-8'))
+            n_ch = ch.get('total_channels', '?')
+            n_ok = sum(1 for x in pr if x.get('ok'))
+            # 订阅内实际线路数 = 各频道 lines 之和
+            n_lines = sum(len(c.get('lines', [])) for c in ch.get('channels', {}).values()) or '?'
+            n_groups = len(json.load(open(os.path.join(SUB, 'iptv_own.json'),
+                                          encoding='utf-8')).get('lives', []))
+            built = ch.get('built_at', '?')
+            live_line = (f'> 直播：最近构建 {built} ｜ **{n_ch}** 频道（实测可播 **{ch.get("verified_channels", "?")}**）'
+                         f' / **{n_lines}** 条线路 ｜ 线路台账 **{len(pr)}** 条（本次可播 **{n_ok}**） ｜ 分 **{n_groups}** 组')
+        except Exception:
+            pass
         block = ('<!-- STATUS:START -->\n'
-                 f'> 最近一次检测：{d["tested_at"]}（{d["network"]}）\n'
-                 f'> 汇总：收录 **{d["total"]}** 个源 ｜ 电视可用 **{len(ok)}** 个 ｜ '
-                 f'主订阅 **{len(normal)}** 个 ｜ 改写救活 **{len(rewritten)}** 个 ｜ '
-                 f'失效隔离 **{len(dead)}** 个 ｜ 前置广告降权 **{len(ad_gated)}** 个\n'
+                 f'> 最近一次点播检测：{d["tested_at"]}（{d["network"]}）\n'
+                 f'> 点播：收录 **{d["total"]}** 源 → 电视可用 **{len(ok)}** 源（主订阅 **{len(normal)}** ｜ '
+                 f'快速精选 **{len(fast)}** ｜ 改写救活 **{len(rewritten)}** ｜ '
+                 f'失效隔离 **{len(dead)}** ｜ 前置广告降权 **{len(ad_gated)}**）\n'
+                 + live_line + '\n'
                  '<!-- STATUS:END -->')
         txt = re.sub(r'<!-- STATUS:START -->.*?<!-- STATUS:END -->', block, txt, flags=re.S)
         open(rp, 'w', encoding='utf-8').write(txt)

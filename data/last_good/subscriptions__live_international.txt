@@ -4,6 +4,7 @@ BBC Lifestyle,mitv://generationnexxxt.com:19806/178e533979bb4ec3af9190ca475f23ef
 BBC World News,mitv://generationnexxxt.com:19806/ecc7214268ee448ab42b65d9f2e2663a
 CGTN,http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 CGTN「vbsky备用」,https://0472.org/hls/cgtn.m3u8
+CGTN「iptvorg备用」,https://0472.org/hls/cgtn.m3u8
 CGTN「老刘备」,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001024/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CGTN「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225510/index.m3u8
 CGTN Documentary,https://english-livebkali.cgtn.com/live/doccgtn.m3u8
@@ -20,6 +21,8 @@ CGTN纪录「Kimentanm」,https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
 CGTN纪录「vbsky备用」,https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 CGTN纪录「老刘备」,http://39.134.66.66/PLTV/88888888/224/3221225509/index.m3u8
 CGTN英语,https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
+CGTN西班牙语,http://45.186.106.147:8880/play/a06f/index.m3u8
+CGTN西班牙语「iptvorg备用」,http://45.165.82.19/test/index.m3u8
 CGTN西语,https://0472.org/hls/cgtnx.m3u8
 CGTN西语「vbsky备用」,https://0472.org/hls/cgtnx.m3u8
 CGTN阿语,https://0472.org/hls/cgtna.m3u8
@@ -52,6 +55,8 @@ TRT World,https://tv-trtworld.medya.trt.com.tr/master.m3u8
 浙江国际「vbsky备用」,http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8
 浙江国际「老刘备」,https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 浙江国际「vbsky备用」,https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
+浙江国际「iptvorg备用」,https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 浙江国际「vbsky备用」,http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8
+浙江国际「iptvorg备用」,https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
 湖南国际,http://175.0.51.26:8899/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 香港国际财经台,mitv://generationnexxxt.com:19806/6aa47af091b54d618d1513b1bc23b0b9
