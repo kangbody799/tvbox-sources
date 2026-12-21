@@ -18,12 +18,20 @@
 
 ### 订阅地址（复制即用）
 
-电视**无需代理、无需翻墙**，整条复制粘贴到影视仓 / TVBox 的订阅地址栏：
+电视**无需代理、无需翻墙**，整条复制粘贴到影视仓 / TVBox 的订阅地址栏即可。
 
-| | 点播（看剧/电影） | 直播（电视频道） |
-|---|---|---|
-| **推荐** | [`tvbox.json`](https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/tvbox.json) | [`iptv_own.json`](https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/iptv_own.json) |
-| **其他格式** | [快速精选](https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/tvbox_fast.json) · [TXT](https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/tvbox.txt) · [分组](https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/by_source.json) | [m3u](https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/iptv_own.m3u) · [可播精选](https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/iptv_verified.m3u) |
+**📺 点播（看剧 / 电影）**
+
+- **主订阅（推荐）**：<https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/tvbox.json>
+- **快速精选**（低延迟）：<https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/tvbox_fast.json>
+- **纯链接 TXT**：<https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/tvbox.txt>
+- **按来源分组**（含「大象」分组）：<https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/by_source.json>
+
+**📡 直播（电视频道）**
+
+- **稳定源（推荐）**：<https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/iptv_own.json>
+- **实测可播精选**：<https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/iptv_verified.m3u>
+- **全量 m3u**：<https://cdn.jsdelivr.net/gh/lhw828/tvbox-sources@main/subscriptions/iptv_own.m3u>
 
 ### 核心特点
 
