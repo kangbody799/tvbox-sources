@@ -18,15 +18,15 @@
     "rule": "中文路径编码"
   },
   {
-    "name": "开心软件",
-    "original": "https://play.iptv365.org/天天开心/api.json",
-    "tv_url": "https://play.iptv365.org/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api.json",
-    "rule": "中文路径编码"
-  },
-  {
     "name": "香雅情",
     "original": "https://play.iptv365.org/香雅情/api.json",
     "tv_url": "https://play.iptv365.org/%E9%A6%99%E9%9B%85%E6%83%85/api.json",
+    "rule": "中文路径编码"
+  },
+  {
+    "name": "开心软件",
+    "original": "https://play.iptv365.org/天天开心/api.json",
+    "tv_url": "https://play.iptv365.org/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api.json",
     "rule": "中文路径编码"
   },
   {
@@ -72,12 +72,6 @@
     "rule": "github(代理/raw)→jsdelivr"
   },
   {
-    "name": "supermeguo18ðŸˆ²",
-    "original": "https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json",
-    "tv_url": "https://cdn.jsdelivr.net/gh/supermeguo/BoxRes@main/Myuse/catcr.json",
-    "rule": "github(代理/raw)→jsdelivr"
-  },
-  {
     "name": "[聚盒] 香雅晴线",
     "original": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
     "tv_url": "https://cdn.jsdelivr.net/gh/xyq254245/xyqonlinerule@main/XYQTVBox.json",
@@ -87,6 +81,12 @@
     "name": "自用版本备用",
     "original": "https://gh-proxy.com/https://raw.githubusercontent.com/xiaolong69/tv/main/1.json",
     "tv_url": "https://cdn.jsdelivr.net/gh/xiaolong69/tv@main/1.json",
+    "rule": "github(代理/raw)→jsdelivr"
+  },
+  {
+    "name": "supermeguo18ðŸˆ²",
+    "original": "https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json",
+    "tv_url": "https://cdn.jsdelivr.net/gh/supermeguo/BoxRes@main/Myuse/catcr.json",
     "rule": "github(代理/raw)→jsdelivr"
   },
   {
@@ -126,21 +126,15 @@
     "rule": "github(代理/raw)→jsdelivr"
   },
   {
-    "name": "[聚盒] 心魔在线",
-    "original": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
-    "tv_url": "https://cdn.jsdelivr.net/gh/yw88075/tvbox@main/yw.json",
-    "rule": "github(代理/raw)→jsdelivr"
-  },
-  {
     "name": "[聚盒] FongMI线路",
     "original": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
     "tv_url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0827.json",
     "rule": "github(代理/raw)→jsdelivr"
   },
   {
-    "name": "[聚盒] 周J线路",
-    "original": "https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/box",
-    "tv_url": "https://cdn.jsdelivr.net/gh/zhoujck/config@main/box",
+    "name": "[聚盒] 心魔在线",
+    "original": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+    "tv_url": "https://cdn.jsdelivr.net/gh/yw88075/tvbox@main/yw.json",
     "rule": "github(代理/raw)→jsdelivr"
   },
   {
@@ -156,6 +150,12 @@
     "rule": "中文路径编码"
   },
   {
+    "name": "[聚盒] 周J线路",
+    "original": "https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/box",
+    "tv_url": "https://cdn.jsdelivr.net/gh/zhoujck/config@main/box",
+    "rule": "github(代理/raw)→jsdelivr"
+  },
+  {
     "name": "[聚盒] 机缘巧盒凯弟",
     "original": "https://jihulab.com/jyqhkd1/kai/-/raw/main/机缘巧盒凯弟.json",
     "tv_url": "https://jihulab.com/jyqhkd1/kai/-/raw/main/%E6%9C%BA%E7%BC%98%E5%B7%A7%E7%9B%92%E5%87%AF%E5%BC%9F.json",
@@ -168,15 +168,15 @@
     "rule": "中文路径编码"
   },
   {
-    "name": "[聚盒] 肥猫.net",
-    "original": "http://肥猫.net/",
-    "tv_url": "http://xn--z7x900a.net/",
-    "rule": "中文路径编码"
-  },
-  {
     "name": "[聚盒] 菜妮丝",
     "original": "https://tv.菜妮丝.top",
     "tv_url": "https://tv.xn--yhqu5zs87a.top",
+    "rule": "中文路径编码"
+  },
+  {
+    "name": "[聚盒] 肥猫.net",
+    "original": "http://肥猫.net/",
+    "tv_url": "http://xn--z7x900a.net/",
     "rule": "中文路径编码"
   },
   {
@@ -198,21 +198,9 @@
     "rule": "中文路径编码"
   },
   {
-    "name": "[聚盒] 宝盒接口",
-    "original": "http://宝盒接口.top",
-    "tv_url": "http://xn--6orr3pi6g9uu.top",
-    "rule": "中文路径编码"
-  },
-  {
     "name": "🚀老刘线路",
     "original": "https://github.moeyy.xyz/https://raw.githubusercontent.com/liu673cn/box/main/m.json",
     "tv_url": "https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json",
-    "rule": "github(代理/raw)→jsdelivr"
-  },
-  {
-    "name": "月光📚在线",
-    "original": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json",
-    "tv_url": "https://cdn.jsdelivr.net/gh/guot55/yg@main/max.json",
     "rule": "github(代理/raw)→jsdelivr"
   },
   {
@@ -220,5 +208,17 @@
     "original": "http://tv.nxog.top/m/111.php?ou=公众号欧歌",
     "tv_url": "http://tv.nxog.top/m/111.php?ou=%E5%85%AC%E4%BC%97%E5%8F%B7%E6%AC%A7%E6%AD%8C",
     "rule": "中文路径编码"
+  },
+  {
+    "name": "[聚盒] 宝盒接口",
+    "original": "http://宝盒接口.top",
+    "tv_url": "http://xn--6orr3pi6g9uu.top",
+    "rule": "中文路径编码"
+  },
+  {
+    "name": "月光📚在线",
+    "original": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json",
+    "tv_url": "https://cdn.jsdelivr.net/gh/guot55/yg@main/max.json",
+    "rule": "github(代理/raw)→jsdelivr"
   }
 ]

@@ -3,18 +3,18 @@
   "count": 3,
   "urls": [
     {
-      "name": "037. bizhangjieðŸˆ²2",
+      "name": "076. supermeguo18ðŸˆ²",
+      "url": "https://cdn.jsdelivr.net/gh/supermeguo/BoxRes@main/Myuse/catcr.json",
+      "group": "大象"
+    },
+    {
+      "name": "078. bizhangjieðŸˆ²2",
       "url": "https://cdn.jsdelivr.net/gh/bizhangjie/CatVodSpider/json/index18.json",
       "group": "大象"
     },
     {
-      "name": "041. bizhangjieðŸˆ²1",
+      "name": "084. bizhangjieðŸˆ²1",
       "url": "https://cdn.jsdelivr.net/gh/bizhangjie/CatVodSpider/json/18sexN.json",
-      "group": "大象"
-    },
-    {
-      "name": "040. supermeguo18ðŸˆ²",
-      "url": "https://cdn.jsdelivr.net/gh/supermeguo/BoxRes@main/Myuse/catcr.json",
       "group": "大象"
     }
   ]
