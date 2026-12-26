@@ -1,5 +1,21 @@
 {
   "note": "大象分组: 已纳入主订阅 tvbox.json, 此处单独列出便于查看",
-  "count": 0,
-  "urls": []
+  "count": 3,
+  "urls": [
+    {
+      "name": "047. supermeguo18ðŸˆ²",
+      "url": "https://cdn.jsdelivr.net/gh/supermeguo/BoxRes@main/Myuse/catcr.json",
+      "group": "大象"
+    },
+    {
+      "name": "068. bizhangjieðŸˆ²2",
+      "url": "https://cdn.jsdelivr.net/gh/bizhangjie/CatVodSpider/json/index18.json",
+      "group": "大象"
+    },
+    {
+      "name": "071. bizhangjieðŸˆ²1",
+      "url": "https://cdn.jsdelivr.net/gh/bizhangjie/CatVodSpider/json/18sexN.json",
+      "group": "大象"
+    }
+  ]
 }

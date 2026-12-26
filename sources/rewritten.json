@@ -12,12 +12,6 @@
     "rule": "github(代理/raw)→jsdelivr"
   },
   {
-    "name": "香雅情",
-    "original": "https://play.iptv365.org/香雅情/api.json",
-    "tv_url": "https://play.iptv365.org/%E9%A6%99%E9%9B%85%E6%83%85/api.json",
-    "rule": "中文路径编码"
-  },
-  {
     "name": "天微",
     "original": "https://play.iptv365.org/天微/api.json",
     "tv_url": "https://play.iptv365.org/%E5%A4%A9%E5%BE%AE/api.json",
@@ -30,6 +24,18 @@
     "rule": "中文路径编码"
   },
   {
+    "name": "香雅情",
+    "original": "https://play.iptv365.org/香雅情/api.json",
+    "tv_url": "https://play.iptv365.org/%E9%A6%99%E9%9B%85%E6%83%85/api.json",
+    "rule": "中文路径编码"
+  },
+  {
+    "name": "南风",
+    "original": "https://play.iptv365.org/南风/api.json",
+    "tv_url": "https://play.iptv365.org/%E5%8D%97%E9%A3%8E/api.json",
+    "rule": "中文路径编码"
+  },
+  {
     "name": "白嫖",
     "original": "https://play.iptv365.org/白嫖/api.json",
     "tv_url": "https://play.iptv365.org/%E7%99%BD%E5%AB%96/api.json",
@@ -39,12 +45,6 @@
     "name": "未知",
     "original": "https://play.iptv365.org/戏曲音乐/api.json",
     "tv_url": "https://play.iptv365.org/%E6%88%8F%E6%9B%B2%E9%9F%B3%E4%B9%90/api.json",
-    "rule": "中文路径编码"
-  },
-  {
-    "name": "南风",
-    "original": "https://play.iptv365.org/南风/api.json",
-    "tv_url": "https://play.iptv365.org/%E5%8D%97%E9%A3%8E/api.json",
     "rule": "中文路径编码"
   },
   {
@@ -72,15 +72,21 @@
     "rule": "bgithub镜像→jsdelivr"
   },
   {
-    "name": "自用版本备用",
-    "original": "https://gh-proxy.com/https://raw.githubusercontent.com/xiaolong69/tv/main/1.json",
-    "tv_url": "https://cdn.jsdelivr.net/gh/xiaolong69/tv@main/1.json",
+    "name": "supermeguo18ðŸˆ²",
+    "original": "https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json",
+    "tv_url": "https://cdn.jsdelivr.net/gh/supermeguo/BoxRes@main/Myuse/catcr.json",
     "rule": "github(代理/raw)→jsdelivr"
   },
   {
     "name": "[聚盒] 香雅晴线",
     "original": "https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
     "tv_url": "https://cdn.jsdelivr.net/gh/xyq254245/xyqonlinerule@main/XYQTVBox.json",
+    "rule": "github(代理/raw)→jsdelivr"
+  },
+  {
+    "name": "自用版本备用",
+    "original": "https://gh-proxy.com/https://raw.githubusercontent.com/xiaolong69/tv/main/1.json",
+    "tv_url": "https://cdn.jsdelivr.net/gh/xiaolong69/tv@main/1.json",
     "rule": "github(代理/raw)→jsdelivr"
   },
   {
@@ -102,27 +108,21 @@
     "rule": "中文路径编码"
   },
   {
+    "name": "[聚盒] FongMI线路",
+    "original": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
+    "tv_url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0827.json",
+    "rule": "github(代理/raw)→jsdelivr"
+  },
+  {
     "name": "[聚盒] 高天流云",
     "original": "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
     "tv_url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json",
     "rule": "github(代理/raw)→jsdelivr"
   },
   {
-    "name": "[聚盒] 宝盒备用",
-    "original": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
-    "tv_url": "https://cdn.jsdelivr.net/gh/guot55/yg@main/pg/bh.json",
-    "rule": "github(代理/raw)→jsdelivr"
-  },
-  {
     "name": "[聚盒] 心魔在线",
     "original": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
     "tv_url": "https://cdn.jsdelivr.net/gh/yw88075/tvbox@main/yw.json",
-    "rule": "github(代理/raw)→jsdelivr"
-  },
-  {
-    "name": "[聚盒] FongMI线路",
-    "original": "https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json",
-    "tv_url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0827.json",
     "rule": "github(代理/raw)→jsdelivr"
   },
   {
@@ -136,6 +136,12 @@
     "original": "http://tvbox.王二小放牛娃.top",
     "tv_url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top",
     "rule": "中文路径编码"
+  },
+  {
+    "name": "[聚盒] 宝盒备用",
+    "original": "https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json",
+    "tv_url": "https://cdn.jsdelivr.net/gh/guot55/yg@main/pg/bh.json",
+    "rule": "github(代理/raw)→jsdelivr"
   },
   {
     "name": "[聚盒] X4菠菜园少儿",
@@ -156,15 +162,15 @@
     "rule": "中文路径编码"
   },
   {
-    "name": "[聚盒] 菜妮丝",
-    "original": "https://tv.菜妮丝.top",
-    "tv_url": "https://tv.xn--yhqu5zs87a.top",
-    "rule": "中文路径编码"
-  },
-  {
     "name": "[聚盒] 肥猫.net",
     "original": "http://肥猫.net/",
     "tv_url": "http://xn--z7x900a.net/",
+    "rule": "中文路径编码"
+  },
+  {
+    "name": "[聚盒] 菜妮丝",
+    "original": "https://tv.菜妮丝.top",
+    "tv_url": "https://tv.xn--yhqu5zs87a.top",
     "rule": "中文路径编码"
   },
   {
@@ -180,15 +186,15 @@
     "rule": "github(代理/raw)→jsdelivr"
   },
   {
-    "name": "[聚盒] 影视仓单线",
-    "original": "http://影视仓.com/",
-    "tv_url": "http://xn--5mqx81b535a.com/",
-    "rule": "中文路径编码"
-  },
-  {
     "name": "🚀讴歌线路",
     "original": "http://tv.nxog.top/m/111.php?ou=公众号欧歌",
     "tv_url": "http://tv.nxog.top/m/111.php?ou=%E5%85%AC%E4%BC%97%E5%8F%B7%E6%AC%A7%E6%AD%8C",
+    "rule": "中文路径编码"
+  },
+  {
+    "name": "[聚盒] 影视仓单线",
+    "original": "http://影视仓.com/",
+    "tv_url": "http://xn--5mqx81b535a.com/",
     "rule": "中文路径编码"
   },
   {

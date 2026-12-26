@@ -76,7 +76,6 @@ TVB星河,https://cdn6.cc.cd/163189/tvbxh
 音乐速递「音乐」,https://cdn.ttvb.eu.org/huya/19439762
 风云.剧场,http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226950/index.m3u8
 风云剧场,http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226950/index.m3u8
-风云剧场「vbsky备用」,https://live.264788.xyz/channel/fengyunjuchang?streamid=31e7b5b7032d25dd215a4069cdee1a48&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 龙华卡通,https://cdn.qd.je/163189/lhkt
 龙华日韩,https://cdn.qd.je/163189/lhrh
 龙华洋片,https://cdn.qd.je/163189/lhyp
