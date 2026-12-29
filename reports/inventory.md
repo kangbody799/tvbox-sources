@@ -1,14 +1,14 @@
 # 源资产清单
 
-- 生成时间: 2026-12-28 16:49:02 CST
-- 数据来源: 2026-12-28 16:49:02 CST (直连(模拟电视,无代理))
+- 生成时间: 2026-12-29 16:35:43 CST
+- 数据来源: 2026-12-29 16:35:43 CST (直连(模拟电视,无代理))
 
 | 分类 | 数量 | 文件 |
 |---|---|---|
-| ✅ 可用(主订阅) | 108 | `subscriptions/tvbox.json` |
-| ⚡ 精选快速源(<1.5s) | 95 | `subscriptions/tvbox_fast.json` |
+| ✅ 可用(主订阅) | 107 | `subscriptions/tvbox.json` |
+| ⚡ 精选快速源(<1.5s) | 85 | `subscriptions/tvbox_fast.json` |
 | 🔧 改写救活 | 36 | `sources/rewritten.json` |
-| ❌ 失效单列 | 136 | `sources/dead.json` |
+| ❌ 失效单列 | 137 | `sources/dead.json` |
 | 🐘 大象分组(已纳入主订阅) | 3 | `sources/adult.json` |
 | ⚠️ 前置广告降权(已后置) | 0 | `sources/ad_gated.json` |
 
@@ -21,112 +21,111 @@
 |---|---|---|---|
 | 001. [聚盒] FongMI线路 | [聚盒] FongMI线路 | 0.02s |  |
 | 002. 💎胜寒线路 | 💎胜寒线路 | 0.02s |  |
-| 003. [聚盒] 高天流云 | [聚盒] 高天流云 | 0.03s |  |
-| 004. 🚀老刘线路 | 🚀老刘线路 | 0.03s |  |
-| 005. 老刘备m | 老刘备m | 0.04s |  |
-| 006. 🍈自用仓库 | 🍈自用仓库 | 0.04s |  |
-| 007. [聚盒] X4菠菜园 | [聚盒] X4菠菜园 | 0.06s |  |
-| 008. [聚盒] X4菠菜园少儿 | [聚盒] X4菠菜园少儿 | 0.06s |  |
-| 009. [聚盒] 健康家用 | [聚盒] 健康家用 | 0.06s |  |
-| 010. 天微 | 天微 | 0.08s |  |
-| 011. 白嫖 | 白嫖 | 0.08s |  |
-| 012. 未知 | 未知 | 0.09s |  |
-| 013. 香雅情 | 香雅情 | 0.09s |  |
-| 014. 短剧仓库 | 短剧仓库 | 0.1s |  |
-| 015. [聚盒] 香雅晴线 | [聚盒] 香雅晴线 | 0.11s |  |
-| 016. 菜妮丝 | 菜妮丝 | 0.11s |  |
-| 017. 高天流云 FM | 高天流云 FM | 0.11s |  |
-| 018. 高天流云 FTY | 高天流云 FTY | 0.11s |  |
-| 019. [聚盒] 心魔在线 | [聚盒] 心魔在线 | 0.12s |  |
-| 020. 南风 | 南风 | 0.12s |  |
-| 021. 高天流云 PG | 高天流云 PG | 0.12s |  |
-| 022. 自用版本 | 自用版本 | 0.13s |  |
-| 023. [聚盒] 宝盒备用 | [聚盒] 宝盒备用 | 0.15s |  |
-| 024. 开心软件 | 开心软件 | 0.15s |  |
-| 025. [聚盒] 机缘巧盒凯弟 | [聚盒] 机缘巧盒凯弟 | 0.18s |  |
-| 026. [聚盒] Clun在线 | [聚盒] Clun在线 | 0.19s |  |
-| 027. 高天流云 XYQ | 高天流云 XYQ | 0.2s |  |
-| 028. 高天流云 No.1 | 高天流云 No.1 | 0.21s |  |
-| 029. 🚀老刘备线路 | 🚀老刘备线路 | 0.23s |  |
-| 030. [聚盒] 菜妮丝 | [聚盒] 菜妮丝 | 0.24s |  |
-| 031. supermeguo18ðŸˆ² | supermeguo18ðŸˆ² | 0.28s |  |
-| 032. 盒子迷 | 盒子迷 | 0.28s |  |
-| 033. 高天流云 JS | 高天流云 JS | 0.28s |  |
-| 034. 潇洒 | 潇洒 | 0.32s |  |
-| 035. [聚盒] 小盒子4K（新） | [聚盒] 小盒子4K（新） | 0.34s |  |
-| 036. 乐哥短剧 | 乐哥短剧 | 0.34s |  |
-| 037. 分享者 | 分享者 | 0.35s |  |
-| 038. 我的云盘-自用 | 我的云盘-自用 | 0.38s |  |
-| 039. 🐼肥猫🐼 | 🐼肥猫🐼 | 0.38s |  |
-| 040. [聚盒] 周J线路 | [聚盒] 周J线路 | 0.4s |  |
-| 041. [聚盒] 小盒子单仓 | [聚盒] 小盒子单仓 | 0.4s |  |
-| 042. [聚盒] 小盒子2027 | [聚盒] 小盒子2027 | 0.41s |  |
-| 043. [聚盒] 牛二线路 | [聚盒] 牛二线路 | 0.41s |  |
-| 044. [聚盒] zhangqun1818 | [聚盒] zhangqun1818 | 0.43s |  |
-| 045. 🚀讴歌线路 | 🚀讴歌线路 | 0.43s |  |
-| 046. 唐门-wex(vip) | 唐门-wex(vip) | 0.45s |  |
-| 047. 月光📚在线 | 月光📚在线 | 0.46s |  |
-| 048. [聚盒] 盒子迷2026 | [聚盒] 盒子迷2026 | 0.5s |  |
-| 049. [聚盒] 老张线路 | [聚盒] 老张线路 | 0.53s |  |
-| 050. [聚盒] 夏夏影视 | [聚盒] 夏夏影视 | 0.54s |  |
-| 051. 唐门-aiwex(space) | 唐门-aiwex(space) | 0.54s |  |
-| 052. 唐门-newwex(vip) | 唐门-newwex(vip) | 0.54s |  |
-| 053. 科技长青 | 科技长青 | 0.54s |  |
-| 054. [聚盒] 星微Vip | [聚盒] 星微Vip | 0.56s |  |
-| 055. [聚盒] 机缘巧盒凯弟1 | [聚盒] 机缘巧盒凯弟1 | 0.57s |  |
-| 056. bizhangjieðŸˆ²1 | bizhangjieðŸˆ²1 | 0.57s |  |
-| 057. 唐门-ai(王二小) | 唐门-ai(王二小) | 0.58s |  |
-| 058. 唐门-new(987) | 唐门-new(987) | 0.67s |  |
-| 059. 唐门-new(王二小) | 唐门-new(王二小) | 0.67s |  |
-| 060. 唐门-tv(123) | 唐门-tv(123) | 0.67s |  |
-| 061. [聚盒] 肥猫.net | [聚盒] 肥猫.net | 0.68s |  |
-| 062. bizhangjieðŸˆ²2 | bizhangjieðŸˆ²2 | 0.68s |  |
-| 063. [聚盒] 嗷呜2线 | [聚盒] 嗷呜2线 | 0.71s |  |
-| 064. [聚盒] 软件小哥 | [聚盒] 软件小哥 | 0.71s |  |
-| 065. ⚪PG⚪ | ⚪PG⚪ | 0.71s |  |
-| 066. 124.71.19.220单仓(备用) | 124.71.19.220单仓(备用) | 0.73s |  |
-| 067. 真心 | 真心 | 0.75s |  |
-| 068. 唐门-tvbox(puny) | 唐门-tvbox(puny) | 0.77s |  |
-| 069. 唐门-aiwex(vip) | 唐门-aiwex(vip) | 0.79s |  |
-| 070. 唐门-new(123) | 唐门-new(123) | 0.81s |  |
-| 071. 唐门-tvbox(王二小) | 唐门-tvbox(王二小) | 0.81s |  |
-| 072. 👼游魂┃少儿频道 | 👼游魂┃少儿频道 | 0.84s |  |
-| 073. 🎨游魂┃动漫城 | 🎨游魂┃动漫城 | 0.89s |  |
-| 074. 唐门-tv(987) | 唐门-tv(987) | 0.99s |  |
-| 075. 180189单仓(备用) | 180189单仓(备用) | 1.0s |  |
-| 076. 🎥游魂┃短剧 | 🎥游魂┃短剧 | 1.01s |  |
-| 077. 🚀游魂┃小米 | 🚀游魂┃小米 | 1.02s |  |
-| 078. 🚀游魂┃东篱 | 🚀游魂┃东篱 | 1.03s |  |
-| 079. [聚盒] 幸福年年 | [聚盒] 幸福年年 | 1.05s |  |
-| 080. 俊佬top98 | 俊佬top98 | 1.06s |  |
-| 081. [聚盒] 小马线路 | [聚盒] 小马线路 | 1.08s |  |
-| 082. 🚀游魂┃菜妮丝 | 🚀游魂┃菜妮丝 | 1.08s |  |
-| 083. 🐟 摸 鱼 | 🐟 摸 鱼 | 1.1s |  |
-| 084. 🚀游魂┃肥猫 | 🚀游魂┃肥猫 | 1.1s |  |
-| 085. 🚀游魂┃二月红 | 🚀游魂┃二月红 | 1.12s |  |
-| 086. 🚀游魂┃饭太硬 | 🚀游魂┃饭太硬 | 1.12s |  |
-| 087. 🚀游魂┃PG | 🚀游魂┃PG | 1.15s |  |
-| 088. 😹游魂┃余生 | 😹游魂┃余生 | 1.18s |  |
-| 089. 🚀游魂┃真心 | 🚀游魂┃真心 | 1.18s |  |
-| 090. 🚀游魂┃王二小 | 🚀游魂┃王二小 | 1.2s |  |
-| 091. [聚盒] 宝盒接口 | [聚盒] 宝盒接口 | 1.27s |  |
-| 092. 王二小 | 王二小 | 1.28s |  |
-| 093. [聚盒] 挺好分享 | [聚盒] 挺好分享 | 1.36s |  |
-| 094. 🚀游魂┃摸鱼 | 🚀游魂┃摸鱼 | 1.43s |  |
-| 095. 我的py(可下载本地使用) | 我的py(可下载本地使用) | 1.49s |  |
-| 096. 💎小马线路 | 💎小马线路 | 1.52s |  |
-| 097. 🚀游魂┃高天流云 | 🚀游魂┃高天流云 | 1.55s |  |
-| 098. 自用版本备用 | 自用版本备用 | 1.58s |  |
-| 099. 胜寒 | 胜寒 | 1.59s |  |
-| 100. [聚盒] 刺桐娱乐 | [聚盒] 刺桐娱乐 | 1.62s |  |
-| 101. [聚盒] 影视仓单线 | [聚盒] 影视仓单线 | 1.85s |  |
-| 102. 影视仓官方(one) | 影视仓官方(one) | 1.92s |  |
-| 103. 🚀游魂┃哈基米 | 🚀游魂┃哈基米 | 1.95s |  |
-| 104. 🚀游魂┃嗷呜 | 🚀游魂┃嗷呜 | 1.99s |  |
-| 105. 🚀游魂┃驸马 | 🚀游魂┃驸马 | 2.14s |  |
-| 106. 🚀游魂┃王二小(新) | 🚀游魂┃王二小(新) | 2.21s |  |
-| 107. 刺刺音乐 | 刺刺音乐 | 2.37s |  |
-| 108. [聚盒] 动漫专属 | [聚盒] 动漫专属 | 3.76s |  |
+| 003. [聚盒] 香雅晴线 | [聚盒] 香雅晴线 | 0.03s |  |
+| 004. [聚盒] 高天流云 | [聚盒] 高天流云 | 0.03s |  |
+| 005. 老刘备m | 老刘备m | 0.03s |  |
+| 006. 高天流云 JS | 高天流云 JS | 0.03s |  |
+| 007. 🚀老刘线路 | 🚀老刘线路 | 0.03s |  |
+| 008. [聚盒] X4菠菜园 | [聚盒] X4菠菜园 | 0.06s |  |
+| 009. [聚盒] X4菠菜园少儿 | [聚盒] X4菠菜园少儿 | 0.06s |  |
+| 010. [聚盒] 健康家用 | [聚盒] 健康家用 | 0.06s |  |
+| 011. 天微 | 天微 | 0.06s |  |
+| 012. 🍈自用仓库 | 🍈自用仓库 | 0.06s |  |
+| 013. 南风 | 南风 | 0.07s |  |
+| 014. 未知 | 未知 | 0.07s |  |
+| 015. 短剧仓库 | 短剧仓库 | 0.07s |  |
+| 016. 开心软件 | 开心软件 | 0.09s |  |
+| 017. 白嫖 | 白嫖 | 0.09s |  |
+| 018. [聚盒] Clun在线 | [聚盒] Clun在线 | 0.11s |  |
+| 019. 我的py(可下载本地使用) | 我的py(可下载本地使用) | 0.11s |  |
+| 020. 潇洒 | 潇洒 | 0.11s |  |
+| 021. 胜寒 | 胜寒 | 0.11s |  |
+| 022. 自用版本 | 自用版本 | 0.11s |  |
+| 023. 菜妮丝 | 菜妮丝 | 0.11s |  |
+| 024. 高天流云 XYQ | 高天流云 XYQ | 0.11s |  |
+| 025. 乐哥短剧 | 乐哥短剧 | 0.12s |  |
+| 026. 香雅情 | 香雅情 | 0.12s |  |
+| 027. 高天流云 FTY | 高天流云 FTY | 0.12s |  |
+| 028. 我的云盘-自用 | 我的云盘-自用 | 0.13s |  |
+| 029. 高天流云 FM | 高天流云 FM | 0.13s |  |
+| 030. [聚盒] 机缘巧盒凯弟 | [聚盒] 机缘巧盒凯弟 | 0.18s |  |
+| 031. [聚盒] 宝盒备用 | [聚盒] 宝盒备用 | 0.2s |  |
+| 032. supermeguo18ðŸˆ² | supermeguo18ðŸˆ² | 0.2s |  |
+| 033. 分享者 | 分享者 | 0.2s |  |
+| 034. 月光📚在线 | 月光📚在线 | 0.2s |  |
+| 035. 自用版本备用 | 自用版本备用 | 0.2s |  |
+| 036. 高天流云 PG | 高天流云 PG | 0.2s |  |
+| 037. [聚盒] 周J线路 | [聚盒] 周J线路 | 0.21s |  |
+| 038. [聚盒] 心魔在线 | [聚盒] 心魔在线 | 0.21s |  |
+| 039. [聚盒] 菜妮丝 | [聚盒] 菜妮丝 | 0.23s |  |
+| 040. 🚀老刘备线路 | 🚀老刘备线路 | 0.23s |  |
+| 041. 高天流云 No.1 | 高天流云 No.1 | 0.3s |  |
+| 042. 180189单仓(备用) | 180189单仓(备用) | 0.31s |  |
+| 043. [聚盒] 小盒子4K（新） | [聚盒] 小盒子4K（新） | 0.34s |  |
+| 044. [聚盒] 小盒子单仓 | [聚盒] 小盒子单仓 | 0.39s |  |
+| 045. [聚盒] 肥猫.net | [聚盒] 肥猫.net | 0.4s |  |
+| 046. [聚盒] 小盒子2027 | [聚盒] 小盒子2027 | 0.42s |  |
+| 047. 唐门-wex(vip) | 唐门-wex(vip) | 0.43s |  |
+| 048. 🚀讴歌线路 | 🚀讴歌线路 | 0.43s |  |
+| 049. [聚盒] zhangqun1818 | [聚盒] zhangqun1818 | 0.46s |  |
+| 050. [聚盒] 牛二线路 | [聚盒] 牛二线路 | 0.47s |  |
+| 051. [聚盒] 嗷呜2线 | [聚盒] 嗷呜2线 | 0.51s |  |
+| 052. [聚盒] 星微Vip | [聚盒] 星微Vip | 0.51s |  |
+| 053. 唐门-new(123) | 唐门-new(123) | 0.52s |  |
+| 054. [聚盒] 机缘巧盒凯弟1 | [聚盒] 机缘巧盒凯弟1 | 0.53s |  |
+| 055. [聚盒] 夏夏影视 | [聚盒] 夏夏影视 | 0.55s |  |
+| 056. 唐门-aiwex(space) | 唐门-aiwex(space) | 0.56s |  |
+| 057. 唐门-newwex(vip) | 唐门-newwex(vip) | 0.56s |  |
+| 058. [聚盒] 老张线路 | [聚盒] 老张线路 | 0.57s |  |
+| 059. 唐门-aiwex(vip) | 唐门-aiwex(vip) | 0.58s |  |
+| 060. [聚盒] 盒子迷2026 | [聚盒] 盒子迷2026 | 0.59s |  |
+| 061. 唐门-ai(王二小) | 唐门-ai(王二小) | 0.59s |  |
+| 062. 唐门-tvbox(puny) | 唐门-tvbox(puny) | 0.59s |  |
+| 063. 盒子迷 | 盒子迷 | 0.61s |  |
+| 064. 科技长青 | 科技长青 | 0.61s |  |
+| 065. bizhangjieðŸˆ²2 | bizhangjieðŸˆ²2 | 0.64s |  |
+| 066. 唐门-tv(123) | 唐门-tv(123) | 0.66s |  |
+| 067. bizhangjieðŸˆ²1 | bizhangjieðŸˆ²1 | 0.68s |  |
+| 068. 唐门-new(987) | 唐门-new(987) | 0.68s |  |
+| 069. 唐门-new(王二小) | 唐门-new(王二小) | 0.68s |  |
+| 070. 🐼肥猫🐼 | 🐼肥猫🐼 | 0.68s |  |
+| 071. [聚盒] 软件小哥 | [聚盒] 软件小哥 | 0.72s |  |
+| 072. 真心 | 真心 | 0.72s |  |
+| 073. 124.71.19.220单仓(备用) | 124.71.19.220单仓(备用) | 0.73s |  |
+| 074. ⚪PG⚪ | ⚪PG⚪ | 0.74s |  |
+| 075. 唐门-tv(987) | 唐门-tv(987) | 0.74s |  |
+| 076. 唐门-tvbox(王二小) | 唐门-tvbox(王二小) | 0.78s |  |
+| 077. 🎨游魂┃动漫城 | 🎨游魂┃动漫城 | 0.98s |  |
+| 078. [聚盒] 小马线路 | [聚盒] 小马线路 | 1.01s |  |
+| 079. 俊佬top98 | 俊佬top98 | 1.04s |  |
+| 080. 🚀游魂┃肥猫 | 🚀游魂┃肥猫 | 1.05s |  |
+| 081. 🚀游魂┃小米 | 🚀游魂┃小米 | 1.24s |  |
+| 082. 王二小 | 王二小 | 1.26s |  |
+| 083. [聚盒] 挺好分享 | [聚盒] 挺好分享 | 1.28s |  |
+| 084. 刺刺音乐 | 刺刺音乐 | 1.45s |  |
+| 085. 🚀游魂┃东篱 | 🚀游魂┃东篱 | 1.45s |  |
+| 086. 💎小马线路 | 💎小马线路 | 1.52s |  |
+| 087. [聚盒] 宝盒接口 | [聚盒] 宝盒接口 | 1.57s |  |
+| 088. 🐟 摸 鱼 | 🐟 摸 鱼 | 1.63s |  |
+| 089. [聚盒] 刺桐娱乐 | [聚盒] 刺桐娱乐 | 1.64s |  |
+| 090. 🚀游魂┃PG | 🚀游魂┃PG | 1.69s |  |
+| 091. 😹游魂┃余生 | 😹游魂┃余生 | 1.72s |  |
+| 092. 🚀游魂┃摸鱼 | 🚀游魂┃摸鱼 | 1.86s |  |
+| 093. 🚀游魂┃王二小 | 🚀游魂┃王二小 | 1.92s |  |
+| 094. 🎥游魂┃短剧 | 🎥游魂┃短剧 | 2.05s |  |
+| 095. 🚀游魂┃嗷呜 | 🚀游魂┃嗷呜 | 2.06s |  |
+| 096. [聚盒] 动漫专属 | [聚盒] 动漫专属 | 2.15s |  |
+| 097. 影视仓官方(one) | 影视仓官方(one) | 2.19s |  |
+| 098. [聚盒] 影视仓单线 | [聚盒] 影视仓单线 | 2.42s |  |
+| 099. 🚀游魂┃哈基米 | 🚀游魂┃哈基米 | 2.45s |  |
+| 100. 🚀游魂┃二月红 | 🚀游魂┃二月红 | 2.67s |  |
+| 101. 👼游魂┃少儿频道 | 👼游魂┃少儿频道 | 2.74s |  |
+| 102. 🚀游魂┃饭太硬 | 🚀游魂┃饭太硬 | 2.81s |  |
+| 103. 🚀游魂┃王二小(新) | 🚀游魂┃王二小(新) | 2.82s |  |
+| 104. 🚀游魂┃真心 | 🚀游魂┃真心 | 2.99s |  |
+| 105. 🚀游魂┃高天流云 | 🚀游魂┃高天流云 | 4.87s |  |
+| 106. 🚀游魂┃驸马 | 🚀游魂┃驸马 | 5.32s |  |
+| 107. [聚盒] 幸福年年 | [聚盒] 幸福年年 | 9.6s |  |
 
 ## 改写救活的源(原始 → 电视友好地址)
 
@@ -142,6 +141,9 @@
 - **开心软件** (中文路径编码)
   - 原: `https://play.iptv365.org/天天开心/api.json`
   - 新: `https://play.iptv365.org/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api.json`
+- **南风** (中文路径编码)
+  - 原: `https://play.iptv365.org/南风/api.json`
+  - 新: `https://play.iptv365.org/%E5%8D%97%E9%A3%8E/api.json`
 - **香雅情** (中文路径编码)
   - 原: `https://play.iptv365.org/香雅情/api.json`
   - 新: `https://play.iptv365.org/%E9%A6%99%E9%9B%85%E6%83%85/api.json`
@@ -154,226 +156,224 @@
 - **短剧仓库** (中文路径编码)
   - 原: `https://play.iptv365.org/短剧频道/api.json`
   - 新: `https://play.iptv365.org/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/api.json`
-- **南风** (中文路径编码)
-  - 原: `https://play.iptv365.org/南风/api.json`
-  - 新: `https://play.iptv365.org/%E5%8D%97%E9%A3%8E/api.json`
 - **分享者** (github(代理/raw)→jsdelivr)
   - 原: `https://github.moeyy.xyz/https://raw.githubusercontent.com/maoystv/6/main/001.json`
   - 新: `https://cdn.jsdelivr.net/gh/maoystv/6@main/001.json`
-- **乐哥短剧** (github(代理/raw)→jsdelivr)
-  - 原: `https://github.moeyy.xyz/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/dj.json`
-  - 新: `https://cdn.jsdelivr.net/gh/lege0001/TVbox@refs/heads/main/TV/dj.json`
 - **胜寒** (bgithub镜像→jsdelivr)
   - 原: `https://raw.bgithub.xyz/hanhan8127/TVBox/main/hanXC.json`
   - 新: `https://cdn.jsdelivr.net/gh/hanhan8127/TVBox@main/hanXC.json`
+- **乐哥短剧** (github(代理/raw)→jsdelivr)
+  - 原: `https://github.moeyy.xyz/https://raw.githubusercontent.com/lege0001/TVbox/refs/heads/main/TV/dj.json`
+  - 新: `https://cdn.jsdelivr.net/gh/lege0001/TVbox@refs/heads/main/TV/dj.json`
 - **supermeguo18ðŸˆ²** (github(代理/raw)→jsdelivr)
   - 原: `https://raw.githubusercontent.com/supermeguo/BoxRes/main/Myuse/catcr.json`
   - 新: `https://cdn.jsdelivr.net/gh/supermeguo/BoxRes@main/Myuse/catcr.json`
 - **[聚盒] 香雅晴线** (github(代理/raw)→jsdelivr)
   - 原: `https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json`
   - 新: `https://cdn.jsdelivr.net/gh/xyq254245/xyqonlinerule@main/XYQTVBox.json`
-- **🚀老刘备线路** (github(代理/raw)→jsdelivr)
-  - 原: `https://gh-proxy.com/https://raw.githubusercontent.com/liu673cn/box/main/m.json`
-  - 新: `https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json`
-- **💎胜寒线路** (github(代理/raw)→jsdelivr)
-  - 原: `https://gh-proxy.com/https://raw.githubusercontent.com/hanhan8127/TVBox/main/hanXC.json`
-  - 新: `https://cdn.jsdelivr.net/gh/hanhan8127/TVBox@main/hanXC.json`
 - **自用版本备用** (github(代理/raw)→jsdelivr)
   - 原: `https://gh-proxy.com/https://raw.githubusercontent.com/xiaolong69/tv/main/1.json`
   - 新: `https://cdn.jsdelivr.net/gh/xiaolong69/tv@main/1.json`
+- **💎胜寒线路** (github(代理/raw)→jsdelivr)
+  - 原: `https://gh-proxy.com/https://raw.githubusercontent.com/hanhan8127/TVBox/main/hanXC.json`
+  - 新: `https://cdn.jsdelivr.net/gh/hanhan8127/TVBox@main/hanXC.json`
+- **🚀老刘备线路** (github(代理/raw)→jsdelivr)
+  - 原: `https://gh-proxy.com/https://raw.githubusercontent.com/liu673cn/box/main/m.json`
+  - 新: `https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json`
 - **唐门-new(王二小)** (中文路径编码)
   - 原: `http://new.王二小放牛娃.top`
   - 新: `http://new.xn--4kq62z5rby2qupq9ub.top`
-- **[聚盒] 宝盒备用** (github(代理/raw)→jsdelivr)
-  - 原: `https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json`
-  - 新: `https://cdn.jsdelivr.net/gh/guot55/yg@main/pg/bh.json`
+- **唐门-tvbox(王二小)** (中文路径编码)
+  - 原: `http://tvbox.王二小放牛娃.top`
+  - 新: `http://tvbox.xn--4kq62z5rby2qupq9ub.top`
 - **[聚盒] 高天流云** (github(代理/raw)→jsdelivr)
   - 原: `https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json`
   - 新: `https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json`
 - **[聚盒] FongMI线路** (github(代理/raw)→jsdelivr)
   - 原: `https://gh-proxy.com/raw.githubusercontent.com//gaotianliuyun/gao/master/0827.json`
   - 新: `https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0827.json`
-- **[聚盒] 心魔在线** (github(代理/raw)→jsdelivr)
-  - 原: `https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json`
-  - 新: `https://cdn.jsdelivr.net/gh/yw88075/tvbox@main/yw.json`
-- **唐门-tvbox(王二小)** (中文路径编码)
-  - 原: `http://tvbox.王二小放牛娃.top`
-  - 新: `http://tvbox.xn--4kq62z5rby2qupq9ub.top`
 - **[聚盒] 周J线路** (github(代理/raw)→jsdelivr)
   - 原: `https://gh-proxy.com/raw.githubusercontent.com/zhoujck/config/main/box`
   - 新: `https://cdn.jsdelivr.net/gh/zhoujck/config@main/box`
-- **[聚盒] X4菠菜园少儿** (中文路径编码)
-  - 原: `https://0.wudaozhe.net/5/tv少儿.json`
-  - 新: `https://0.wudaozhe.net/5/tv%E5%B0%91%E5%84%BF.json`
+- **[聚盒] 宝盒备用** (github(代理/raw)→jsdelivr)
+  - 原: `https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/pg/bh.json`
+  - 新: `https://cdn.jsdelivr.net/gh/guot55/yg@main/pg/bh.json`
+- **[聚盒] 心魔在线** (github(代理/raw)→jsdelivr)
+  - 原: `https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json`
+  - 新: `https://cdn.jsdelivr.net/gh/yw88075/tvbox@main/yw.json`
 - **[聚盒] 机缘巧盒凯弟** (中文路径编码)
   - 原: `https://jihulab.com/jyqhkd1/kai/-/raw/main/机缘巧盒凯弟.json`
   - 新: `https://jihulab.com/jyqhkd1/kai/-/raw/main/%E6%9C%BA%E7%BC%98%E5%B7%A7%E7%9B%92%E5%87%AF%E5%BC%9F.json`
+- **[聚盒] X4菠菜园少儿** (中文路径编码)
+  - 原: `https://0.wudaozhe.net/5/tv少儿.json`
+  - 新: `https://0.wudaozhe.net/5/tv%E5%B0%91%E5%84%BF.json`
 - **[聚盒] 星微Vip** (中文路径编码)
   - 原: `https://7337.kstore.vip/xw/测试勿传`
   - 新: `https://7337.kstore.vip/xw/%E6%B5%8B%E8%AF%95%E5%8B%BF%E4%BC%A0`
+- **[聚盒] 肥猫.net** (中文路径编码)
+  - 原: `http://肥猫.net/`
+  - 新: `http://xn--z7x900a.net/`
 - **[聚盒] 菜妮丝** (中文路径编码)
   - 原: `https://tv.菜妮丝.top`
   - 新: `https://tv.xn--yhqu5zs87a.top`
 - **[聚盒] 盒子迷2026** (中文路径编码)
   - 原: `https://盒子迷.top/禁止贩卖`
   - 新: `https://xn--i8sz35d1yr.top/%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96`
-- **[聚盒] 肥猫.net** (中文路径编码)
-  - 原: `http://肥猫.net/`
-  - 新: `http://xn--z7x900a.net/`
 - **盒子迷** (中文路径编码)
   - 原: `https://xn--i8sz35d1yr.top/禁止贩卖`
   - 新: `https://xn--i8sz35d1yr.top/%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96`
 - **🚀老刘线路** (github(代理/raw)→jsdelivr)
   - 原: `https://github.moeyy.xyz/https://raw.githubusercontent.com/liu673cn/box/main/m.json`
   - 新: `https://cdn.jsdelivr.net/gh/liu673cn/box@main/m.json`
-- **[聚盒] 宝盒接口** (中文路径编码)
-  - 原: `http://宝盒接口.top`
-  - 新: `http://xn--6orr3pi6g9uu.top`
-- **🚀讴歌线路** (中文路径编码)
-  - 原: `http://tv.nxog.top/m/111.php?ou=公众号欧歌`
-  - 新: `http://tv.nxog.top/m/111.php?ou=%E5%85%AC%E4%BC%97%E5%8F%B7%E6%AC%A7%E6%AD%8C`
 - **[聚盒] 影视仓单线** (中文路径编码)
   - 原: `http://影视仓.com/`
   - 新: `http://xn--5mqx81b535a.com/`
 - **月光📚在线** (github(代理/raw)→jsdelivr)
   - 原: `https://gh-proxy.com/https://raw.githubusercontent.com/guot55/yg/main/max.json`
   - 新: `https://cdn.jsdelivr.net/gh/guot55/yg@main/max.json`
+- **[聚盒] 宝盒接口** (中文路径编码)
+  - 原: `http://宝盒接口.top`
+  - 新: `http://xn--6orr3pi6g9uu.top`
+- **🚀讴歌线路** (中文路径编码)
+  - 原: `http://tv.nxog.top/m/111.php?ou=公众号欧歌`
+  - 新: `http://tv.nxog.top/m/111.php?ou=%E5%85%AC%E4%BC%97%E5%8F%B7%E6%AC%A7%E6%AD%8C`
 
 ## 失效源清单
 
 - ❌ 天天 — HTTP 0 — `http://cdn.qiaoji8.com/tvbox.json`
+- ❌ 蜂蜜 — HTTP 404 — `https://cdn.jsdelivr.net/gh/FongMi/CatVodSpider@main/json/demo.json`
 - ❌ TV — HTTP 403 — `http://tv.nxog.top/m`
-- ❌ 玩盒助手 — HTTP 0 — `https://chuanshuo.77blog.cn/tv.json`
 - ❌ XS — HTTP 403 — `https://git.acwing.com/ocean2025/ocean/-/raw/main/api.json`
+- ❌ 玩盒助手 — HTTP 0 — `https://chuanshuo.77blog.cn/tv.json`
 - ❌ 小米 — HTTP 404 — `http://www.mpanso.com/小米/DEMO.json`
 - ❌ 聚玩盒子 — HTTP 200 — `http://xhztv.top/4k.json`
-- ❌ 摸鱼儿 — HTTP 200 — `http://xn--ihqu10cn4c.xn--v4q818bf34b.com`
-- ❌ 饭太硬 — HTTP 200 — `http://www.xn--sss604efuw.net/tv`
-- ❌ 盐枭 — HTTP 0 — `https://9xi4o.tk/tvbox.json`
 - ❌ 橘子柚影视 — HTTP 200 — `https://gh-proxy.com/raw.githubusercontent.com/hackyjso/box/main/jzy.t`
+- ❌ 摸鱼儿 — HTTP 200 — `http://xn--ihqu10cn4c.xn--v4q818bf34b.com`
+- ❌ 盐枭 — HTTP 0 — `https://9xi4o.tk/tvbox.json`
 - ❌ 蜗牛科技 — HTTP 200 — `https://tv.xn--11x555b.top/svip`
+- ❌ 饭太硬 — HTTP 200 — `http://www.xn--sss604efuw.net/tv`
 - ❌ 驸马 — HTTP 404 — `http://fmys.top/fmys.json`
-- ❌ 欧歌 — HTTP 0 — `https://xn--reer-rp5imh.v.nxog.top/api.php?id=3`
 - ❌ 东曦视界 — HTTP 200 — `https://box.iqinu.com/`
-- ❌ 蜂蜜 — HTTP 404 — `https://cdn.jsdelivr.net/gh/FongMi/CatVodSpider@main/json/demo.json`
-- ❌ 环宇轩 — HTTP 200 — `https://github.moeyy.xyz/https://raw.githubusercontent.com/xnftv/xnf/m`
+- ❌ 雷蒙 — HTTP 200 — `https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/l`
+- ❌ 欧歌 — HTTP 0 — `https://xn--reer-rp5imh.v.nxog.top/api.php?id=3`
 - ❌ 小脑斧 — HTTP 401 — `https://6492.kstore.space/xnf/xnf.json`
-- ❌ PizazzGY — HTTP 404 — `https://github.moeyy.xyz/https://github.com/PizazzGY/TVBox/blob/main/a`
-- ❌ [聚盒] 少儿频道 — HTTP 200 — `https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer`
-- ❌ 恋影 — HTTP 0 — `https://www.lianyingtv.com/fast/fast`
+- ❌ 环宇轩 — HTTP 200 — `https://github.moeyy.xyz/https://raw.githubusercontent.com/xnftv/xnf/m`
 - ❌ 傻逼线路（验证码777） — HTTP 403 — `https://fmbox.cc`
-- ❌ 南风 — HTTP 200 — `https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVB`
-- ❌ 嗷呜 — HTTP 200 — `http://itv666.cc/aowu/config.webp`
+- ❌ 恋影 — HTTP 0 — `https://www.lianyingtv.com/fast/fast`
+- ❌ [聚盒] 少儿频道 — HTTP 200 — `https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer`
 - ❌ 花生 — HTTP 404 — `https://o.nxog.top/apitv.php?id=9`
-- ❌ 无名之辈 — HTTP 401 — `https://4708.kstore.space/svip/svip.json`
+- ❌ PizazzGY — HTTP 404 — `https://github.moeyy.xyz/https://github.com/PizazzGY/TVBox/blob/main/a`
+- ❌ 南风 — HTTP 200 — `https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVB`
 - ❌ 多多 — HTTP 404 — `https://o.nxog.top/apitv.php?id=12`
 - ❌ 残月 — HTTP 200 — `https://bitbucket.org/1771245847/tvbox/raw/main/tvbox.json`
+- ❌ 无名之辈 — HTTP 401 — `https://4708.kstore.space/svip/svip.json`
+- ❌ 潇洒 — HTTP 404 — `https://9877.kstore.space/AnotherD/api.json`
 - ❌ 光哥 — HTTP 404 — `https://o.nxog.top/apitv.php?id=100&b=o`
-- ❌ 蓝天 — HTTP 423 — `https://gitee.com/ltby1/vip/raw/master/蓝天白云.json`
-- ❌ 青龙 — HTTP 423 — `https://gitee.com/yiwu369/6758/raw/master/青龙/1.json`
 - ❌ 🚀老虎线路 — HTTP 0 — `http://tv.laohu.cool/tvbox.json`
 - ❌ 🚀One线路 — HTTP 404 — `https://ghproxy.cn/https://raw.githubusercontent.com/leevi0709/one/mai`
-- ❌ 雷蒙 — HTTP 403 — `https://gh-proxy.com/raw.githubusercontent.com/n3rddd/N3RD/master/JN/l`
+- ❌ 🐹月光线路 — HTTP 200 — `https://ghproxy.cn/https://raw.githubusercontent.com/guot55/yg/main/yg`
 - ❌ 🌹双龙备1仓 — HTTP 0 — `https://by1.430520.xyz/?b=ao双龙oa`
 - ❌ 🌷双龙2仓 — HTTP 0 — `https://by2.nxog.fun/?b=ao双龙oa`
 - ❌ 🐹欧歌线路 — HTTP 0 — `https://xn--tkh-mf3g9f.v.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=i`
-- ❌ 🍎双龙主仓 — HTTP 0 — `https://xn--aooa-mb1gy821b.v.nxog.top/nxog/oua.php?b=ao双龙oa`
+- ❌ 青龙 — HTTP 423 — `https://gitee.com/yiwu369/6758/raw/master/青龙/1.json`
 - ❌ 🍉砂锅仓库 — HTTP 200 — `https://agit.ai/ddx/TVBox/raw/branch/master/d.json`
-- ❌ 🍑天微仓库 — HTTP 404 — `https://tvkj.top/DC.txt`
+- ❌ 嗷呜 — HTTP 200 — `http://itv666.cc/aowu/config.webp`
 - ❌ ☘️雷电/tvbox/dc.txt — HTTP 0 — `clan://localhost/Pictures/tvbox/dc.txt`
-- ❌ 🥭木鱼仓库 — HTTP 404 — `https://d.kstore.dev/download/12020/ck.json`
+- ❌ 🍑天微仓库 — HTTP 404 — `https://tvkj.top/DC.txt`
+- ❌ 🍎双龙主仓 — HTTP 0 — `https://xn--aooa-mb1gy821b.v.nxog.top/nxog/oua.php?b=ao双龙oa`
 - ❌ 👽饭太硬👿 — HTTP 200 — `https://www.xn--sss604efuw.cc/tv`
-- ❌ 🐹月光线路 — HTTP 200 — `https://ghproxy.cn/https://raw.githubusercontent.com/guot55/yg/main/yg`
+- ❌ 🤓网络🤓 — HTTP 404 — `https://8815.kstore.vip/tvbox/wmz`
+- ❌ 蓝天 — HTTP 423 — `https://gitee.com/ltby1/vip/raw/master/蓝天白云.json`
+- ❌ 🥭木鱼仓库 — HTTP 404 — `https://d.kstore.dev/download/12020/ck.json`
 - ❌ 🐟摸鱼🐟 — HTTP 0 — `http://www.xn--ihq545aq7p.com`
-- ❌ 🐹青龙线路 — HTTP 423 — `https://gitee.com/yiwu369/6758/raw/master/1.json`
-- ❌ 🍐吾爱仓库 — HTTP 404 — `http://liucn.cc/box/d2.txt`
-- ❌ 🥝多多仓库 — HTTP 404 — `http://liucn.cc/bs/d4.txt`
+- ❌ 💫潇洒💫 — HTTP 404 — `https://9877.kstore.space/one.json`
 - ❌ 🤓东篱🤓 — HTTP 200 — `https://16151.kstore.space`
+- ❌ 🥝多多仓库 — HTTP 404 — `http://liucn.cc/bs/d4.txt`
+- ❌ 🍐吾爱仓库 — HTTP 404 — `http://liucn.cc/box/d2.txt`
+- ❌ 📚道长📚 — HTTP 404 — `https://gitlab.com/duomv/dzhipy/-/raw/main/index.json`
 - ❌ 🌈欧歌🌈 — HTTP 0 — `https://xn--dkw0c.v.nxog.top/m/`
 - ❌ Yoursmile — HTTP 200 — `https://agit.ai/Yoursmile7/TVBox/raw/branch/master/XC.json`
-- ❌ 📚道长📚 — HTTP 404 — `https://gitlab.com/duomv/dzhipy/-/raw/main/index.json`
+- ❌ 🐹青龙线路 — HTTP 423 — `https://gitee.com/yiwu369/6758/raw/master/1.json`
 - ❌ 🐿️嗷呜🐿️ — HTTP 200 — `http://www.xn--nsr30bl8nb2kyt7a8vs.top/tv`
 - ❌ 醉卧东风短剧 — HTTP 0 — `http://74.120.175.78/JK/XYQTVBox/dj.json`
 - ❌ 巧技 — HTTP 0 — `http://pandown.pro/tvbox/tvbox.json`
-- ❌ 潇洒 — HTTP 0 — `https://9877.kstore.space/AnotherD/api.json`
-- ❌ 🚀游魂┃小虎斑 — HTTP 200 — `https://www.iyouhun.com/tv/xhb`
-- ❌ 🐯虎斑🐯 — HTTP 200 — `http://hb.xn--yet24tmq1a.site:25252/仅供测试`
 - ❌ 🚀游魂┃南风 — HTTP 200 — `https://www.iyouhun.com/tv/nf`
-- ❌ 🤓网络🤓 — HTTP 0 — `https://8815.kstore.vip/tvbox/wmz`
-- ❌ 💫潇洒💫 — HTTP 0 — `https://9877.kstore.space/one.json`
+- ❌ 🐯虎斑🐯 — HTTP 200 — `http://hb.xn--yet24tmq1a.site:25252/仅供测试`
+- ❌ 🚀游魂┃小虎斑 — HTTP 200 — `https://www.iyouhun.com/tv/xhb`
 - ❌ 👿小米👿 — HTTP 0 — `https://www.tangsan.fun/tv`
 - ❌ 👼游魂┃儿童专属 — HTTP 200 — `https://www.iyouhun.com/tv/et`
 - ❌ 🚀游魂┃牛播一 — HTTP 200 — `https://www.iyouhun.com/tv/nb`
 - ❌ 🧡讴歌本地🧡 — HTTP 0 — `clan://localhost/itvba/tvbox/ouge/111.json`
 - ❌ 🧡肥猫本地🧡 — HTTP 0 — `clan://localhost/itvba/tvbox/feimao/facat.json`
 - ❌ 🧡小米本地🧡 — HTTP 0 — `clan://localhost/itvba/tvbox/xiaomi/xiaomi.json`
+- ❌ [聚盒] 拾光趣乐屋 — HTTP 200 — `https://jiekou.netlify.app/svip.json`
+- ❌ [聚盒] 嗨哥魔改 — HTTP 200 — `https://api.hgyx.vip/hgyx.json`
 - ❌ [聚盒] 月光宝盒源 — HTTP 200 — `https://3043.kstore.space/bhvip/bh/box.json`
 - ❌ [聚盒] 宝盒线路2026 — HTTP 200 — `https://3043.kstore.space/bhvip/bh/bh2.json`
-- ❌ [聚盒] 拾光趣乐屋 — HTTP 200 — `https://jiekou.netlify.app/svip.json`
-- ❌ [聚盒] X4菠菜园全量 — HTTP 200 — `https://0.wudaozhe.net/5/x4all.json`
-- ❌ [聚盒] 嗨哥魔改 — HTTP 200 — `https://api.hgyx.vip/hgyx.json`
 - ❌ [聚盒] 黄金在线 — HTTP 200 — `https://gitlab.com/lzc1021lzc/hjfggzs.hjys/-/raw/main/hjys.free.json`
+- ❌ [聚盒] 饭太硬4 — HTTP 200 — `http://fty.888484.xyz/tv`
 - ❌ [聚盒] X4菠菜园增强 — HTTP 200 — `https://0.wudaozhe.net/5/x4pro.json`
+- ❌ [聚盒] X4菠菜园全量 — HTTP 200 — `https://0.wudaozhe.net/5/x4all.json`
 - ❌ [聚盒] 东篱在线 — HTTP 200 — `https://chigua.eu.org`
 - ❌ [聚盒] 南风线路 — HTTP 200 — `https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVB`
-- ❌ [聚盒] 饭太硬4 — HTTP 200 — `http://fty.888484.xyz/tv`
-- ❌ [聚盒] 雷蒙影视 — HTTP 200 — `https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/lemj.json`
-- ❌ [聚盒] 月光宝盒1 — HTTP 200 — `https://raw.githubusercontent.com/guot55/yg/refs/heads/main/ygbox.json`
-- ❌ [聚盒] 分享者 — HTTP 200 — `http://hucongrong.web3v.work/风水/fxz/fxz.json`
 - ❌ [聚盒] 分享在线 — HTTP 404 — `http://hucongrong.web3v.work/%E9%A3%8E%E6%B0%B4/fxz/fxz.json`
+- ❌ [聚盒] 月光宝盒1 — HTTP 200 — `https://raw.githubusercontent.com/guot55/yg/refs/heads/main/ygbox.json`
+- ❌ [聚盒] 雷蒙影视 — HTTP 200 — `https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/lemj.json`
+- ❌ [聚盒] 分享者 — HTTP 200 — `http://hucongrong.web3v.work/风水/fxz/fxz.json`
+- ❌ [聚盒] 传说线路 — HTTP 200 — `http://tjf1100.serv00.net`
 - ❌ [聚盒] 饭太硬2 — HTTP 200 — `http://www.饭太硬.net/tv`
 - ❌ [聚盒] 饭太硬3 — HTTP 200 — `http://www.饭太硬.art/tv`
-- ❌ 饭太硬4 — HTTP 0 — `http://fty.xxooo.cf/tv`
 - ❌ 饭太硬3 — HTTP 200 — `http://www.xn--sss604efuw.art/tv`
+- ❌ 饭太硬4 — HTTP 0 — `http://fty.xxooo.cf/tv`
+- ❌ 🚀游魂┃菜妮丝 — HTTP 0 — `https://www.iyouhun.com/tv/lns`
 - ❌ 🍯毒盒 — HTTP 0 — `https://xn--8owq8u.com/tv`
-- ❌ [聚盒] 传说线路 — HTTP 200 — `http://tjf1100.serv00.net`
-- ❌ 🐔肥猫 — HTTP 404 — `http://xn--ihqu10cn4c.xn--z7x900a.live/接口禁止贩卖`
-- ❌ 🦆神仙线路 — HTTP 0 — `http://dp.sxtv.top:88/img`
 - ❌ 🍯影视仓 — HTTP 401 — `https://download.kstore.space/download/2883/nzk/nzk0722.json`
+- ❌ 🐔肥猫 — HTTP 404 — `http://xn--ihqu10cn4c.xn--z7x900a.live/接口禁止贩卖`
+- ❌ 🍯PG线路 — HTTP 403 — `https://git.acwing.com/iduoduo/orange/-/raw/main/jsm.json`
+- ❌ 🦆神仙线路 — HTTP 0 — `http://dp.sxtv.top:88/img`
 - ❌ 😹影视资源 — HTTP 200 — `http://bp.tvbox.cam`
 - ❌ 😹玄珠 — HTTP 403 — `https://jihulab.com/xuanzhuapp/xzys/-/raw/main/xzvip.json`
 - ❌ 🦉飘零 — HTTP 404 — `https://100km.top/0`
-- ❌ 🍯PG线路 — HTTP 403 — `https://git.acwing.com/iduoduo/orange/-/raw/main/jsm.json`
 - ❌ 🐹dxawi — HTTP 404 — `https://dxawi.github.io/0/0.json`
 - ❌ 饭太硬 — HTTP 200 — `http://www.xn--sss604efuw.com/tv`
-- ❌ 🚀南风线路 — HTTP 200 — `https://github.moeyy.xyz/https://raw.githubusercontent.com/yoursmile66`
 - ❌ 🚀喵影视 — HTTP 0 — `http://meowtv.cn/tv`
+- ❌ 🚀南风线路 — HTTP 200 — `https://github.moeyy.xyz/https://raw.githubusercontent.com/yoursmile66`
+- ❌ 🍍云星仓库 — HTTP 0 — `http://itvbox.cc/可视TV/云星日记/仓库/api.json`
 - ❌ 🚀小虎斑线 — HTTP 0 — `https://hb.xyyh.online/tvbox`
 - ❌ 🚀小苹果线 — HTTP 404 — `https://bitbucket.org/xduo/duoapi/raw/master/xpg.json`
 - ❌ 🚀宝盒线路 — HTTP 0 — `http://mzjk.top/禁止贩卖`
-- ❌ [聚盒] 英格里希嗷呜 — HTTP 200 — `http://www.英格里希嗷呜.top/tv`
 - ❌ 🚀刘伟线路 — HTTP 403 — `https://git.acwing.com/lw0704/66/-/raw/master/jjzx.json`
-- ❌ 🚀毒盒线路 — HTTP 0 — `https://xn--8owq8u.com/tv/`
 - ❌ 🚀剪影线路 — HTTP 403 — `https://git.acwing.com/lkq0379/zjys/-/raw/main/zjys.json`
-- ❌ 🍨饭硬专线 — HTTP 200 — `http://www.xn--sss604efuw.cc/tv`
-- ❌ 备用📚在线 — HTTP 200 — `https://gh.jasonzeng.dev/https://raw.githubusercontent.com/xmbjm/svip/`
-- ❌ SVIP📚在线 — HTTP 200 — `https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs`
-- ❌ 乐哥📚在线 — HTTP 0 — `https://xn--fjq53n.xyz/TV/Zy.json`
-- ❌ O  K📚在线 — HTTP 0 — `http://ok321.top/ok`
-- ❌ D佬📚在线 — HTTP 401 — `http://2883.kstore.space/nzk/nzk0722.json`
-- ❌ 多多📚在线 — HTTP 404 — `https://gh-proxy.com/raw.githubusercontent.com/leevi0709/one/main/jsm.`
-- ❌ 🌠公众号丨挺好专享 — HTTP 0 — `https://zthaa.top/thzx/th.json`
+- ❌ 🚀毒盒线路 — HTTP 0 — `https://xn--8owq8u.com/tv/`
 - ❌ 📛公众号丨挺好分享 — HTTP 0 — `https://zthaa.top/th/api.json`
+- ❌ 🌠公众号丨挺好专享 — HTTP 0 — `https://zthaa.top/thzx/th.json`
+- ❌ [聚盒] 英格里希嗷呜 — HTTP 200 — `http://www.英格里希嗷呜.top/tv`
+- ❌ SVIP📚在线 — HTTP 200 — `https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs`
+- ❌ 备用📚在线 — HTTP 200 — `https://gh.jasonzeng.dev/https://raw.githubusercontent.com/xmbjm/svip/`
+- ❌ 乐哥📚在线 — HTTP 0 — `https://xn--fjq53n.xyz/TV/Zy.json`
+- ❌ 🍨饭硬专线 — HTTP 200 — `http://www.xn--sss604efuw.cc/tv`
+- ❌ O  K📚在线 — HTTP 0 — `http://ok321.top/ok`
+- ❌ 多多📚在线 — HTTP 404 — `https://gh-proxy.com/raw.githubusercontent.com/leevi0709/one/main/jsm.`
+- ❌ D佬📚在线 — HTTP 401 — `http://2883.kstore.space/nzk/nzk0722.json`
+- ❌ [聚盒] 小虎斑 — HTTP 200 — `http://hb.小虎斑.site:25252/仅供测试`
 - ❌ PG📚在线 — HTTP 403 — `https://cnb.cool/fish2018/pg/-/git/raw/master/jsm.json`
 - ❌ 真訫📚在线 — HTTP 403 — `https://cnb.cool/fish2018/zx/-/git/raw/master/FongMi.json`
 - ❌ 雷霆📚在线 — HTTP 200 — `https://gh-proxy.com/https://raw.githubusercontent.com/n3rddd/N3RD/mas`
-- ❌ 🍍云星仓库 — HTTP 0 — `http://itvbox.cc/可视TV/云星日记/仓库/api.json`
 - ❌ 公子📚在线 — HTTP 0 — `http://xn--b9w.l5.ca/`
 - ❌ 特别📚在线 — HTTP 404 — `https://gh-proxy.com/raw.githubusercontent.com/yuanwangokk-1/TV-BOX/re`
-- ❌ [聚盒] 小虎斑 — HTTP 200 — `http://hb.小虎斑.site:25252/仅供测试`
-- ❌ 短剧📚在线 — HTTP 200 — `http://jiduo.3116598.xyz`
-- ❌ 剧场📚在线 — HTTP 0 — `https://xn--fjq53n.xyz/dj.json`
-- ❌ 听书📚在线 — HTTP 0 — `https://xn--fjq53n.xyz/Ting/Tshu.json`
-- ❌ 🚀蓝天线路 — HTTP 423 — `https://gitee.com/lukei7/lib/raw/Luck/%E8%87%AA%E5%BB%BA.json`
 - ❌ 蜂蜜📚在线 — HTTP 200 — `https://qu.ax/uanw.json`
 - ❌ 琉芸📚在线 — HTTP 403 — `https://git.acwing.com/999/tvbox/-/raw/main/%E5%BD%B1%E8%A7%86.json`
 - ❌ 龙伊📚在线 — HTTP 200 — `https://xn--qoqw77q.top`
-- ❌ 各种网盘📚在线 — HTTP 404 — `https://gh-proxy.com/https://raw.githubusercontent.com/PizazzGY/TVBox/`
-- ❌ 欧歌备用📚在线 — HTTP 0 — `https://xn--biib-rp5imh.v.nxog.top/apitv.php`
+- ❌ 剧场📚在线 — HTTP 0 — `https://xn--fjq53n.xyz/dj.json`
+- ❌ 听书📚在线 — HTTP 0 — `https://xn--fjq53n.xyz/Ting/Tshu.json`
 - ❌ 传说📚在线 — HTTP 200 — `http://tjf1100.serv00.net/`
 - ❌ 多多📚在线 — HTTP 200 — `https://yydsys.top/duo`
-- ❌ 🚀青龙影线 — HTTP 423 — `https://gitee.com/yiwu369/6758/raw/master/%E9%9D%92%E9%BE%99/1.json`
 - ❌ 刺刺📚在线 — HTTP 404 — `https://d.kstore.dev/download/8975/刺刺专用音乐接口.json`
+- ❌ 各种网盘📚在线 — HTTP 404 — `https://gh-proxy.com/https://raw.githubusercontent.com/PizazzGY/TVBox/`
+- ❌ 🚀蓝天线路 — HTTP 423 — `https://gitee.com/lukei7/lib/raw/Luck/%E8%87%AA%E5%BB%BA.json`
+- ❌ 🚀青龙影线 — HTTP 423 — `https://gitee.com/yiwu369/6758/raw/master/%E9%9D%92%E9%BE%99/1.json`
 - ❌ 肥猫 — HTTP 302 — `http://xn--z7x900a.com`
+- ❌ 短剧📚在线 — HTTP 301 — `http://jiduo.3116598.xyz`
+- ❌ 欧歌备用📚在线 — HTTP 0 — `https://xn--biib-rp5imh.v.nxog.top/apitv.php`
 - ❌ 小米📚在线 — HTTP 0 — `http://miqk.cc/小米/DEMO.json`
 - ❌ 😹吾爱 — HTTP 0 — `http://52pan.top:81/api/v3/file/get/174964/%E5%90%BE%E7%88%B1%E8%AF%84`
